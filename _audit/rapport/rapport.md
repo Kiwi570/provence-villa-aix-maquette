@@ -1,15 +1,15 @@
 # Rapport d’audit
 
-Projet : `provence-villa-aix-maquette` · 07/12/2026 17:09:58 · 1 min · 2 page(s) · audit standard ciblé sur /contact,/en/contact (étapes : fichiers, mesures)
+Projet : `provence-villa-aix-maquette` · 07/12/2026 17:54:28 · 2 min · 11 page(s) · audit complet (étapes : fichiers, bords)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261207-160917-standard-cible-partiel` · version ?v=1
+- Passe : `20261207-165224-complet-partiel` · version ?v=1
 - Échecs : **0**
-- À regarder : **8**
+- À regarder : **4**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (22), balayage (2)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), bords de l’écran (11)
 
 ## Passes de cette version (?v=1)
 
@@ -23,7 +23,9 @@ Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fa
 | 20261207-155300-complet-partiel | complet | toutes | fichiers, mesures, ecran | 3 | 28 | 0 | échecs |
 | 20261207-160349-complet-cible-partiel | complet | /,/en/la-maison,/la-maison | fichiers, mesures | 0 | 7 | 0 | complet |
 | 20261207-160719-standard-cible-partiel | standard | /,/en | fichiers, mesures | 0 | 6 | 0 | complet |
-| **20261207-160917-standard-cible-partiel** (celle-ci) | standard | /contact,/en/contact | fichiers, mesures | 0 | 8 | 0 | complet |
+| 20261207-160917-standard-cible-partiel | standard | /contact,/en/contact | fichiers, mesures | 0 | 8 | 0 | complet |
+| 20261207-161507-complet | complet | toutes | toutes | 0 | 32 | 2 | INCOMPLET |
+| **20261207-165224-complet-partiel** (celle-ci) | complet | toutes | fichiers, bords | 0 | 4 | 0 | complet |
 
 ## Échecs
 
@@ -38,13 +40,6 @@ Aucun.
 - **« à compléter » visible** — `en/tarifs-reservation.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `tarifs-reservation.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
-### section sans visuel (4)
-
-- **section sans visuel** — `/contact` — section#joindre « Trois façons de la joindre WhatsApp Le plus simple » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 844×390 normal, 320×568 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/contact` — section#question « Une question ? Écrivez quelques mots, Isabelle vou » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 844×390 normal, 320×568 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/en/contact` — section#joindre « Three ways to reach her WhatsApp The easiest for a » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/en/contact` — section#question « A question? Write a few words and Isabelle will re » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-
 ## Non lancé
 
 Tout a été lancé.
@@ -53,9 +48,13 @@ Tout a été lancé.
 ## Repères
 
 - Numéro de version des fichiers : ?v=1
-- Journal v1 : 8 étape(s) notée(s), 51 min de travail pour 95 min de budget, 31 min d’attente de l’utilisateur.
-- Audit standard : étapes lourdes sur /contact, /en/contact.
+- Journal v1 : 10 étape(s) notée(s), 109 min de travail pour 140 min de budget, 31 min d’attente de l’utilisateur.
+- Journal : « audit, regard neuf et corrections » 56 min pour 40 prévues.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- bords de l’écran /en/tarifs-reservation 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- bords de l’écran /la-region 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- bords de l’écran /tarifs-reservation 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Bords de l’écran : 868 images d’intro, 14 de voile et 244 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 
 ## Fichiers
 

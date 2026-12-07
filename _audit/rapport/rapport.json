@@ -40,98 +40,6 @@
       "lieux": [
         ""
       ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/contact",
-      "taille": "768×1024",
-      "mode": "normal",
-      "selecteur": "section#joindre « Trois façons de la joindre WhatsApp Le plus simple »",
-      "lieux": [
-        "768×1024 normal",
-        "390×844 normal",
-        "844×390 normal",
-        "320×568 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/contact",
-      "taille": "768×1024",
-      "mode": "normal",
-      "selecteur": "section#question « Une question ? Écrivez quelques mots, Isabelle vou »",
-      "lieux": [
-        "768×1024 normal",
-        "390×844 normal",
-        "844×390 normal",
-        "320×568 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "1366×768 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/en/contact",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#joindre « Three ways to reach her WhatsApp The easiest for a »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/en/contact",
-      "taille": "390×844",
-      "mode": "normal",
-      "selecteur": "section#question « A question? Write a few words and Isabelle will re »",
-      "lieux": [
-        "390×844 normal",
-        "320×568 normal",
-        "768×1024 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1366×768 normal",
-        "1920×1080 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
     }
   ],
   "nonLances": [],
@@ -141,14 +49,17 @@
     "robots.txt": 1,
     "numéro de version": 1,
     "langues": 1,
-    "mesures": 22,
-    "balayage": 2
+    "bords de l’écran": 11
   },
   "infos": [
     "Numéro de version des fichiers : ?v=1",
-    "Journal v1 : 8 étape(s) notée(s), 51 min de travail pour 95 min de budget, 31 min d’attente de l’utilisateur.",
-    "Audit standard : étapes lourdes sur /contact, /en/contact.",
-    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
+    "Journal v1 : 10 étape(s) notée(s), 109 min de travail pour 140 min de budget, 31 min d’attente de l’utilisateur.",
+    "Journal : « audit, regard neuf et corrections » 56 min pour 40 prévues.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "bords de l’écran /en/tarifs-reservation 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /la-region 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /tarifs-reservation 1366×768 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 868 images d’intro, 14 de voile et 244 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px."
   ],
   "grille": []
 }

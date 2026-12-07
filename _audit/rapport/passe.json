@@ -1,15 +1,15 @@
 {
- "id": "20261207-160917-standard-cible-partiel",
- "date": "2026-12-07T16:09:58.250Z",
- "niveau": "standard",
- "pages": "/contact,/en/contact",
+ "id": "20261207-165224-complet-partiel",
+ "date": "2026-12-07T16:54:28.477Z",
+ "niveau": "complet",
+ "pages": "toutes",
  "etapes": [
   "fichiers",
-  "mesures"
+  "bords"
  ],
  "version": "1",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 4,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
