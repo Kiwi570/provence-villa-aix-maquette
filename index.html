@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Provence Villa Aix : maison avec piscine à Rousset, près d&#39;Aix-en-Provence</title>
+<meta name="claude:search" content="Maquette du site d'une maison de vacances avec piscine en Provence, pour six personnes. On y découvre la maison, la région, les tarifs à la semaine et une demande de dates en trois étapes. Couleurs blanc chaux, pierre et bleu bassin, grandes photos et petites animations.">
+<meta name="description" content="Maison de vacances de 140 m² pour 6 personnes à Rousset : 3 chambres, piscine clôturée de 7 × 4 m, terrasse sous pergola. Aix à 15 minutes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://provence-villa-aix-maquette.vercel.app/">
+<link rel="alternate" hreflang="fr" href="https://provence-villa-aix-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://provence-villa-aix-maquette.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://provence-villa-aix-maquette.vercel.app/">
+<style>:root{--fond:#FAF7F1;--texte:#1F2A2E;--voile-fond:#0F4C5C;--menu-fond:#0F4C5C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Provence Villa Aix">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Provence Villa Aix : maison avec piscine à Rousset, près d&#39;Aix-en-Provence">
+<meta property="og:description" content="Maison de vacances de 140 m² pour 6 personnes à Rousset : 3 chambres, piscine clôturée de 7 × 4 m, terrasse sous pergola. Aix à 15 minutes.">
+<meta property="og:url" content="https://provence-villa-aix-maquette.vercel.app/">
+<meta property="og:image" content="https://provence-villa-aix-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La terrasse sous la pergola de Provence Villa Aix, vue sur les pins">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":"Description réelle tirée du relevé, à compléter."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="92" height="79"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="230" height="196" data-ouverture-objet>
+  <p class="ouverture-nom">Provence Villa Aix</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Rousset · Provence</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Provence Villa Aix" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="46" height="39"><span>Provence Villa Aix</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/la-maison" data-libelle="La maison">La maison</a></li><li><a href="/la-region" data-libelle="La région">La région</a></li><li><a href="/tarifs-reservation" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/tarifs-reservation#demande" data-libelle="Tarifs et réservation">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/la-maison" class="menu-lien" data-libelle="La maison">La maison</a></li><li style="--i:2"><a href="/la-region" class="menu-lien" data-libelle="La région">La région</a></li><li style="--i:3"><a href="/tarifs-reservation" class="menu-lien" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683834239">Appeler 06 83 83 42 39</a></p>
+  <p><a class="lien-fleche" href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+  <p><a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-sur bloc-ouverture">Rousset, près d&#39;Aix-en-Provence</p>
+    <h1 class="hero-titre bloc-ouverture"><span class="hero-ligne">Une maison,</span> <span class="hero-ligne"><em>une piscine,</em></span> <span class="hero-ligne">la Provence autour</span></h1>
+    <p class="hero-intro masque-ecran-bas bloc-ouverture">140 m² pour six, entre la Sainte-Victoire et la Sainte-Baume. Isabelle la loue à la semaine.</p>
+    <div class="hero-actions bloc-ouverture">
+      <a href="/tarifs-reservation#demande" class="bouton" data-libelle="Tarifs et réservation" data-action-principale data-survol="magnetique">Demander mes dates</a>
+      <a href="/la-maison" class="lien-fleche" data-libelle="La maison">Visiter la maison</a>
+    </div>
+    <p class="hero-info bloc-ouverture" data-info-cle>6 personnes · 3 chambres · piscine 7 × 4 m</p>
+  </div>
+  <div class="hero-cadre" data-iris-centre>
+    <figure class="media hero-media" style="--cadrage:62% 50%;--cadrage-mobile:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/terrasse-mobile-640.webp 640w, /assets/images/terrasse-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 58vw">
+    <img src="/assets/images/terrasse-1280.webp" srcset="/assets/images/terrasse-640.webp 640w, /assets/images/terrasse-1280.webp 1280w, /assets/images/terrasse-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 58vw" alt="La terrasse sous la pergola, fauteuils et table, vue sur les pins et la montagne" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <span class="pergola" data-effet="ombre-pergola" data-boucle-css aria-hidden="true"></span>
+  </div>
+</section>
+<section class="maison" id="maison" aria-labelledby="maison-titre">
+  <div class="maison-tete">
+    <p class="surtitre" data-anime>Le matin · la maison</p>
+    <h2 id="maison-titre" data-anime="lignes">Trois chambres, six couchages</h2>
+    <p data-anime>Un grand séjour avec cuisine ouverte, une pièce télé, une salle de bain, une salle d&#39;eau et deux WC. Climatisation, wi-fi, linge et ménage compris.</p>
+    <p data-anime><a href="/la-maison" class="lien-fleche" data-libelle="La maison">Visiter la maison</a></p>
+  </div>
+  <div class="lits" data-effet="lits-a-l-echelle">
+    <p class="lits-legende">Les lits, à l&#39;échelle</p>
+    <ul class="lits-liste">
+      <li class="lit" style="--l:160;--i:0">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">160 × 200</span>
+  <span class="lit-nom">Chambre double</span>
+</li>
+      <li class="lit" style="--l:160;--i:1">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">160 × 200</span>
+  <span class="lit-nom">Chambre communicante</span>
+</li>
+      <li class="lit" style="--l:140;--i:2">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">140 × 200</span>
+  <span class="lit-nom">Chambre communicante</span>
+</li>
+    </ul>
+    <p class="lits-pied">Deux chambres communicantes : pratique en famille.</p>
+  </div>
+  <div class="maison-photos-cadre" tabindex="0" role="region" aria-label="Photos de la maison"><ul class="maison-photos" data-anime="cascade">
+    <li><figure class="media " style="--cadrage:45% 55%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/sejour-960.webp" srcset="/assets/images/sejour-480.webp 480w, /assets/images/sejour-640.webp 640w, /assets/images/sejour-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="Le séjour : canapé, fauteuils et table basse" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media " style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/salle-a-manger-960.webp" srcset="/assets/images/salle-a-manger-480.webp 480w, /assets/images/salle-a-manger-640.webp 640w, /assets/images/salle-a-manger-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="La grande table et la cuisine ouverte, avec le poêle" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media " style="--cadrage:40% 60%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-rose-960.webp" srcset="/assets/images/chambre-rose-480.webp 480w, /assets/images/chambre-rose-640.webp 640w, /assets/images/chambre-rose-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="Une des chambres, lit double au mur rose" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul></div>
+</section>
+<section class="bassin" id="piscine" data-moment data-scene aria-labelledby="bassin-titre">
+  <div class="bassin-collant" data-collant>
+    <div class="bassin-eau" data-effet="piscine">
+      <canvas class="bassin-canvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="bassin-plan" aria-hidden="true">
+      <span class="bassin-margelle"></span>
+      <svg class="bassin-cloture" viewBox="0 0 100 100"><rect class="cloture-trait" x="2" y="2" width="96" height="96" rx="6" pathLength="1"/><rect class="cloture-piquets" x="2" y="2" width="96" height="96" rx="6"/></svg>
+      <span class="cote cote--longueur"><span class="cote-trait"></span><span class="cote-valeur">7 m</span></span>
+      <span class="cote cote--largeur"><span class="cote-trait"></span><span class="cote-valeur">4 m</span></span>
+      <span class="jauge"><span class="jauge-eau"></span><span class="jauge-valeur">1,15 m</span></span>
+    </div>
+    <div class="bassin-cartes">
+      <div class="bassin-carte" data-etape="0">
+        <p class="surtitre">Midi · la piscine</p>
+        <h2 id="bassin-titre">Touchez l&#39;eau.</h2>
+        <p>Elle est à vous toute la semaine.</p>
+        <p class="bassin-indice"><span class="indice-souris">Passez la souris sur l&#39;eau</span><span class="indice-doigt">Touchez l&#39;eau du doigt</span></p>
+      </div>
+      <div class="bassin-carte" data-etape="1">
+        <p class="surtitre">Le bassin</p>
+        <p class="bassin-chiffre">7 × 4 m, 1,15 m de fond</p>
+        <p>Sept mètres de long, quatre de large, un mètre quinze de fond.</p>
+      </div>
+      <div class="bassin-carte" data-etape="2">
+        <p class="surtitre">Autour</p>
+        <p class="bassin-chiffre">Clôturée tout autour</p>
+        <p>Et pour l&#39;ombre, la terrasse de 25 m² sous sa pergola.</p>
+      </div>
+      <div class="bassin-carte bassin-carte--fin" data-etape="3">
+        <figure class="media bassin-photo" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/piscine-960.webp" srcset="/assets/images/piscine-480.webp 480w, /assets/images/piscine-640.webp 640w, /assets/images/piscine-960.webp 960w" sizes="(max-width: 760px) 40vw, 24vw" alt="La vraie piscine, derrière sa clôture de bois, dans le jardin" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="bassin-chiffre">La vraie, dans le jardin.</p>
+          <p class="bassin-fin-actions"><a href="/tarifs-reservation" class="bouton" data-libelle="Tarifs et réservation">Voir les semaines</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="bassin-mention">Schéma aux dimensions du bassin</p>
+  </div>
+</section>
+<section class="escapades" id="escapades" aria-labelledby="escapades-titre">
+  <div class="escapades-tete">
+    <p class="surtitre" data-anime>L&#39;après-midi · les escapades</p>
+    <h2 id="escapades-titre" data-anime="lignes">Aix, la mer, les collines</h2>
+    <p data-anime>Temps de route depuis la maison, donnés par Isabelle.</p>
+  </div>
+  <ol class="escapades-liste" data-effet="minutes-qui-comptent">
+    <li class="escapade" style="--i:0">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/aix-1168.webp" srcset="/assets/images/grok/aix-480.webp 480w, /assets/images/grok/aix-640.webp 640w, /assets/images/grok/aix-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="Une place ombragée de platanes et sa petite fontaine" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-min" data-min="15">15</span><span class="escapade-unite"> min</span></p>
+      <h3>Aix-en-Provence</h3>
+      <p>Ses places, ses marchés, ses fontaines.</p>
+    </li><li class="escapade" style="--i:1">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/port-1168.webp" srcset="/assets/images/grok/port-480.webp 480w, /assets/images/grok/port-640.webp 640w, /assets/images/grok/port-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="Des barques de pêche dans un petit port" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-min" data-min="40">40</span><span class="escapade-unite"> min</span></p>
+      <h3>Marseille</h3>
+      <p>Le Vieux-Port et la ville au bord de l&#39;eau.</p>
+    </li><li class="escapade" style="--i:2">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/crique-1168.webp" srcset="/assets/images/grok/crique-480.webp 480w, /assets/images/grok/crique-640.webp 640w, /assets/images/grok/crique-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="Une crique de calcaire blanc et d&#39;eau turquoise vue depuis les pins" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-avant">40 à</span> <span class="escapade-min" data-min="45">45</span><span class="escapade-unite"> min</span></p>
+      <h3>Les calanques et la mer</h3>
+      <p>Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet.</p>
+    </li><li class="escapade" style="--i:3">
+      <figure class="media escapade-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/lavande-1168.webp" srcset="/assets/images/lavande-480.webp 480w, /assets/images/lavande-640.webp 640w, /assets/images/lavande-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="Un champ de lavande en fleur" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <p class="escapade-temps"><span class="escapade-journee">Pour la journée</span></p>
+      <h3>Le Luberon et le Verdon</h3>
+      <p>Les villages du Luberon, le lac de Sainte-Croix, les gorges.</p>
+    </li>
+  </ol>
+  <p class="escapades-acces" data-anime>Gare TGV d&#39;Aix à 30 min · aéroport de Marseille à 45 min · <a href="/la-region" class="lien-fleche" data-libelle="La région">La région</a></p>
+</section>
+<section class="avis fond-bassin" id="avis" aria-labelledby="avis-titre">
+  <div class="avis-tete">
+    <p class="surtitre avis-sur" data-anime><span class="soleil-couchant" data-effet="soleil-couchant" aria-hidden="true"><span class="soleil-disque"></span><span class="soleil-horizon"></span></span>Le soir · les hôtes</p>
+    <h2 id="avis-titre" data-anime="lignes">Ce qu&#39;ils en disent</h2>
+    <p class="avis-note" data-anime><span class="avis-points" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> 5/5 sur HomeExchange, où Isabelle reçoit depuis près de neuf ans.</p>
+  </div>
+  <ul class="avis-liste" data-anime="cascade">
+    <li><blockquote><p>Maison très agréable et parfaitement située pour visiter la région.</p></blockquote></li>
+    <li><blockquote><p>Excellent séjour en famille, maison calme et confortable.</p></blockquote></li>
+    <li><blockquote><p>Très bon accueil et superbe environnement provençal.</p></blockquote></li>
+  </ul>
+  <figure class="media avis-media" data-grok data-fx="parallaxe" style="--cadrage:68% 50%;aspect-ratio:4 / 5">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/soir-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/soir-1280.webp" srcset="/assets/images/grok/soir-640.webp 640w, /assets/images/grok/soir-1280.webp 1280w, /assets/images/grok/soir-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 40vw" alt="Un verre de rosé sur un muret de pierre au soleil couchant" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="semaines" id="semaines" aria-labelledby="semaines-titre">
+  <div class="semaines-tete">
+    <p class="surtitre" data-anime>Les semaines</p>
+    <h2 id="semaines-titre" data-anime="lignes">Une semaine, au moins</h2>
+    <p data-anime>Tarifs 2026, à titre indicatif : linge, ménage, wi-fi et parking compris.</p>
+  </div>
+  <ul class="tickets" data-effet="tickets-semaines">
+    <li class="ticket" style="--i:0">
+      <p class="ticket-mois">Juin</p>
+      <p class="ticket-prix" data-prix>1 700 €</p>
+      <p class="ticket-unite">la semaine</p>
+    </li><li class="ticket" style="--i:1">
+      <p class="ticket-mois">Août</p>
+      <p class="ticket-prix" data-prix>2 100 €</p>
+      <p class="ticket-unite">la semaine</p>
+      <p class="ticket-plus">4 100 € les deux semaines</p>
+    </li><li class="ticket" style="--i:2">
+      <p class="ticket-mois">Octobre</p>
+      <p class="ticket-prix" data-prix>1 000 €</p>
+      <p class="ticket-unite">la semaine</p>
+    </li>
+  </ul>
+  <p class="semaines-pied" data-anime><strong>Saison 2027 : demandez vos dates.</strong> Sept nuits minimum, arrivée à partir de 11 h, départ avant 11 h. <a href="/tarifs-reservation" class="lien-fleche" data-libelle="Tarifs et réservation">Tarifs et conditions</a></p>
+</section>
+<section class="fin fond-bassin" id="fin" aria-labelledby="fin-titre">
+  <img class="fin-logo" src="/assets/images/logo-complet-clair.svg" alt="" width="212" height="262" data-effet="logo-qui-se-dessine">
+  <div class="fin-texte">
+    <h2 id="fin-titre" data-anime="lignes">Vos dates 2027, <em>à la maison</em></h2>
+    <p data-anime>Dites à Isabelle quand vous venez et combien vous serez : elle vous répond avec les disponibilités et le tarif.</p>
+    <p class="fin-actions" data-anime><a href="/tarifs-reservation#demande" class="bouton bouton--clair" data-libelle="Tarifs et réservation">Demander mes dates</a>
+      <a class="bouton bouton--contour-clair" href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-complet-clair.svg" alt="Provence Villa Aix" width="72" height="89">
+      <p>Maison de vacances avec piscine pour six personnes, entre la Sainte-Victoire et la Sainte-Baume.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/la-maison" data-libelle="La maison">La maison</a></li><li><a href="/la-region" data-libelle="La région">La région</a></li><li><a href="/tarifs-reservation" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Rousset, en Provence (13)</strong></p>
+      <ul>
+        <li><a href="tel:+33683834239">06 83 83 42 39</a></li>
+        <li><a href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></li>
+        <li><a href="mailto:contact@provencevillaaix.fr">contact@provencevillaaix.fr</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : formulaires simulés, rien n&#39;est envoyé.</p><p>© 2026 Provence Villa Aix</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683834239">Appeler</a>
+  <a class="bouton" href="/tarifs-reservation#demande" data-libelle="Tarifs et réservation">Réserver</a>
+</div>
+</body>
+</html>

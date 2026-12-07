@@ -1,0 +1,42 @@
+{
+  "nom": "Provence Villa Aix",
+  "adresse": "https://provence-villa-aix-maquette.vercel.app",
+  "siteActuel": "www.provencevillaaix.fr",
+  "version": 1,
+  "langues": [
+    "fr",
+    "en"
+  ],
+  "navigation": [
+    "accueil",
+    "maison",
+    "region",
+    "reserver",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "reserver",
+    "ancre": "demande"
+  },
+  "couleurs": {
+    "fond": "#FAF7F1",
+    "texte": "#1F2A2E",
+    "voile": "#0F4C5C",
+    "menu": "#0F4C5C",
+    "theme": "#FAF7F1"
+  },
+  "formeVoile": "rideau",
+  "contact": {
+    "telephone": "06 83 83 42 39",
+    "telephoneLien": "+33683834239",
+    "whatsapp": "https://wa.me/33683834239",
+    "email": "contact@provencevillaaix.fr",
+    "adresse": "Rousset, en Provence (13)"
+  },
+  "polices": [
+    "/assets/fonts/fraunces-latin-400-normal.woff2",
+    "/assets/fonts/figtree-latin-400-normal.woff2"
+  ],
+  "imagePartage": "terrasse-1280.webp",
+  "curseur": false
+}

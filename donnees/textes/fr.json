@@ -1,0 +1,463 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "whatsapp": "Écrire sur WhatsApp",
+    "sommaire": "Sommaire",
+    "confort": "La maison",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette : formulaires simulés, rien n'est envoyé.",
+    "mentions": "Mentions légales · Politique de confidentialité : à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Rousset · Provence",
+    "pied": "Maison de vacances avec piscine pour six personnes, entre la Sainte-Victoire et la Sainte-Baume.",
+    "demander": "Demander mes dates",
+    "adresse": "Rousset, en Provence (13)"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Provence Villa Aix : maison avec piscine à Rousset, près d'Aix-en-Provence",
+      "description": "Maison de vacances de 140 m² pour 6 personnes à Rousset : 3 chambres, piscine clôturée de 7 × 4 m, terrasse sous pergola. Aix à 15 minutes.",
+      "nav": "Accueil",
+      "partageAlt": "La terrasse sous la pergola de Provence Villa Aix, vue sur les pins",
+      "accroche": "Une maison, une piscine, la Provence autour"
+    },
+    "maison": {
+      "titre": "La maison : 140 m², trois chambres, six couchages · Provence Villa Aix",
+      "description": "Séjour et cuisine ouverte, trois chambres dont deux communicantes, salle de bain, salle d'eau, climatisation. Linge et ménage compris.",
+      "nav": "La maison",
+      "partageAlt": "Le séjour et la cuisine ouverte de la maison",
+      "accroche": "140 m², trois chambres"
+    },
+    "region": {
+      "titre": "La région : Aix à 15 minutes, les calanques à 40 · Provence Villa Aix",
+      "description": "Depuis Rousset : Aix-en-Provence, Marseille, les calanques de Cassis, la Côte bleue, le Luberon et le Verdon. Gare TGV à 30 minutes, aéroport à 45.",
+      "nav": "La région",
+      "partageAlt": "Une baie turquoise de la côte provençale",
+      "accroche": "Tout est à portée de piscine"
+    },
+    "reserver": {
+      "titre": "Tarifs et réservation · Provence Villa Aix",
+      "description": "Tarifs à la semaine, conditions de séjour et demande de dates pour la maison avec piscine de Rousset.",
+      "nav": "Tarifs et réservation",
+      "partageAlt": "Tarifs et réservation de Provence Villa Aix",
+      "accroche": "Une semaine au moins"
+    },
+    "contact": {
+      "titre": "Contact : écrire à Isabelle · Provence Villa Aix",
+      "description": "WhatsApp, téléphone ou e-mail : Isabelle répond à vos questions sur la maison de Rousset.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Provence Villa Aix",
+      "accroche": "Isabelle vous répond"
+    },
+    "404": {
+      "titre": "Page introuvable · Provence Villa Aix",
+      "description": "Cette page est partie se baigner.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "img": {
+    "sejour": "Le séjour : canapé, fauteuils et table basse",
+    "salleAManger": "La grande table et la cuisine ouverte, avec le poêle",
+    "chambreRose": "Une des chambres, lit double au mur rose",
+    "piscine": "La vraie piscine, derrière sa clôture de bois, dans le jardin",
+    "soir": "Un verre de rosé sur un muret de pierre au soleil couchant",
+    "pieceDeVie": "La pièce de vie vue depuis l'escalier",
+    "jardinPiscine": "Le jardin et la piscine clôturée",
+    "chambreBlanche": "Une chambre claire, lit double et placard",
+    "chambreFenetre": "Une pièce lumineuse avec banquette-lit sous la fenêtre",
+    "salleDeBain": "La salle de bain en mosaïque",
+    "linge": "Du linge de lin clair dans la lumière du matin",
+    "jardinEscalier": "L'escalier de pierre du jardin",
+    "baie": "Une baie de la côte, eau turquoise et bateaux au mouillage",
+    "tarifs": "Serviette, chapeau de paille et livre au bord d'une piscine",
+    "contact": "Une vieille clé et son étiquette sur une table de jardin",
+    "page404": "Une bouée seule sur l'eau turquoise"
+  },
+  "tarifs": {
+    "juin": {
+      "mois": "Juin",
+      "prix": "1 700 €"
+    },
+    "aout": {
+      "mois": "Août",
+      "prix": "2 100 €",
+      "deux": "4 100 € les deux semaines"
+    },
+    "octobre": {
+      "mois": "Octobre",
+      "prix": "1 000 €"
+    },
+    "parSemaine": "la semaine"
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Rousset, près d'Aix-en-Provence",
+      "titre1": "Une maison,",
+      "titre2": "une piscine,",
+      "titre3": "la Provence autour",
+      "texte": "140 m² pour six, entre la Sainte-Victoire et la Sainte-Baume. Isabelle la loue à la semaine.",
+      "action": "Demander mes dates",
+      "lien": "Visiter la maison",
+      "info": "6 personnes · 3 chambres · piscine 7 × 4 m",
+      "alt": "La terrasse sous la pergola, fauteuils et table, vue sur les pins et la montagne"
+    },
+    "maison": {
+      "sur": "Le matin · la maison",
+      "titre": "Trois chambres, six couchages",
+      "texte": "Un grand séjour avec cuisine ouverte, une pièce télé, une salle de bain, une salle d'eau et deux WC. Climatisation, wi-fi, linge et ménage compris.",
+      "lien": "Visiter la maison",
+      "lits": "Les lits, à l'échelle",
+      "lit1": "Chambre double",
+      "lit2": "Chambre communicante",
+      "lit3": "Chambre communicante",
+      "communicantes": "Deux chambres communicantes : pratique en famille.",
+      "photosAria": "Photos de la maison"
+    },
+    "bassin": {
+      "sur": "Midi · la piscine",
+      "titre": "Touchez l'eau.",
+      "texte1": "Elle est à vous toute la semaine.",
+      "indiceSouris": "Passez la souris sur l'eau",
+      "indiceDoigt": "Touchez l'eau du doigt",
+      "sur2": "Le bassin",
+      "titre2": "7 × 4 m, 1,15 m de fond",
+      "texte2": "Sept mètres de long, quatre de large, un mètre quinze de fond.",
+      "sur3": "Autour",
+      "titre3": "Clôturée tout autour",
+      "texte3": "Et pour l'ombre, la terrasse de 25 m² sous sa pergola.",
+      "longueur": "7 m",
+      "largeur": "4 m",
+      "profondeur": "1,15 m",
+      "fin": "La vraie, dans le jardin.",
+      "action": "Voir les semaines",
+      "mention": "Schéma aux dimensions du bassin"
+    },
+    "escapades": {
+      "sur": "L'après-midi · les escapades",
+      "titre": "Aix, la mer, les collines",
+      "texte": "Temps de route depuis la maison, donnés par Isabelle.",
+      "a": "à",
+      "journee": "Pour la journée",
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "texte": "Ses places, ses marchés, ses fontaines.",
+        "alt": "Une place ombragée de platanes et sa petite fontaine"
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "texte": "Le Vieux-Port et la ville au bord de l'eau.",
+        "alt": "Des barques de pêche dans un petit port"
+      },
+      "calanques": {
+        "nom": "Les calanques et la mer",
+        "texte": "Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet.",
+        "alt": "Une crique de calcaire blanc et d'eau turquoise vue depuis les pins"
+      },
+      "plusloin": {
+        "nom": "Le Luberon et le Verdon",
+        "texte": "Les villages du Luberon, le lac de Sainte-Croix, les gorges.",
+        "alt": "Un champ de lavande en fleur"
+      },
+      "acces": "Gare TGV d'Aix à 30 min · aéroport de Marseille à 45 min",
+      "lien": "La région"
+    },
+    "avis": {
+      "sur": "Le soir · les hôtes",
+      "titre": "Ce qu'ils en disent",
+      "note": "5/5 sur HomeExchange, où Isabelle reçoit depuis près de neuf ans.",
+      "a1": "Maison très agréable et parfaitement située pour visiter la région.",
+      "a2": "Excellent séjour en famille, maison calme et confortable.",
+      "a3": "Très bon accueil et superbe environnement provençal."
+    },
+    "semaines": {
+      "sur": "Les semaines",
+      "titre": "Une semaine, au moins",
+      "texte": "Tarifs 2026, à titre indicatif : linge, ménage, wi-fi et parking compris.",
+      "saison": "Saison 2027 : demandez vos dates.",
+      "conditions": "Sept nuits minimum, arrivée à partir de 11 h, départ avant 11 h.",
+      "lien": "Tarifs et conditions"
+    },
+    "fin": {
+      "titre1": "Vos dates 2027,",
+      "titre2": "à la maison",
+      "texte": "Dites à Isabelle quand vous venez et combien vous serez : elle vous répond avec les disponibilités et le tarif.",
+      "action": "Demander mes dates"
+    }
+  },
+  "maison": {
+    "ouverture": {
+      "sur": "La maison",
+      "titre": "140 m², trois chambres, six couchages",
+      "texte": "Une maison de famille à Rousset, avec son jardin, sa terrasse sous pergola et sa piscine.",
+      "info": "Climatisation · wi-fi · linge et ménage compris"
+    },
+    "vie": {
+      "titre": "Les pièces de vie",
+      "texte": "Un grand séjour avec cuisine ouverte, et une pièce télé à part pour les soirées.",
+      "sejour": "Le séjour",
+      "salleAManger": "La grande table et la cuisine ouverte",
+      "pieceDeVie": "Vue depuis l'escalier",
+      "jardinPiscine": "Et dehors, le jardin"
+    },
+    "chambres": {
+      "titre": "Trois chambres",
+      "texte": "Une chambre double, et deux chambres communicantes : six personnes au plus.",
+      "planAria": "Les trois lits à l'échelle : 160 × 200 cm, 160 × 200 cm et 140 × 200 cm",
+      "lit1": "Chambre double",
+      "lit2": "Chambre communicante",
+      "lit3": "Chambre communicante",
+      "photosAria": "Photos des chambres"
+    },
+    "eaux": {
+      "titre": "Deux salles d'eau",
+      "sdb": "salle de bain",
+      "sde": "salle d'eau",
+      "wc": "WC séparés"
+    },
+    "compris": {
+      "titre": "Compris dans la semaine",
+      "clim": "Climatisation",
+      "wifi": "Wi-fi gratuit",
+      "linge": "Linge de maison",
+      "menage": "Ménage",
+      "parking": "Parking gratuit",
+      "tele": "Pièce télé"
+    },
+    "dehors": {
+      "titre": "Le dehors",
+      "texte": "Une terrasse privative de 25 m² sous pergola, un jardin et une piscine clôturée de 7 × 4 m.",
+      "lien": "Toucher l'eau"
+    },
+    "fin": {
+      "titre": "Sept nuits au moins, six personnes au plus."
+    }
+  },
+  "region": {
+    "ouverture": {
+      "sur": "La région",
+      "titre": "Tout est à portée de piscine",
+      "texte": "Rousset est entre la Sainte-Victoire et la Sainte-Baume : Aix d'un côté, la mer de l'autre.",
+      "info": "Aix à 15 min · calanques à 40-45 min"
+    },
+    "route": {
+      "titre": "Par temps de route",
+      "texte": "Depuis la maison, en voiture, d'après Isabelle.",
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "texte": "La ville la plus proche, ses marchés et ses places."
+      },
+      "tgv": {
+        "nom": "Gare TGV d'Aix-en-Provence",
+        "texte": "Pour arriver en train."
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "texte": "Le Vieux-Port, les quartiers au bord de l'eau."
+      },
+      "mer": {
+        "nom": "Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet",
+        "texte": "Les calanques, les plages et les petits ports."
+      },
+      "aeroport": {
+        "nom": "Aéroport de Marseille",
+        "texte": "Pour arriver en avion."
+      },
+      "journee": {
+        "nom": "Le Luberon, le lac de Sainte-Croix, les gorges du Verdon",
+        "texte": "Plus loin, pour une journée entière."
+      }
+    },
+    "montagnes": {
+      "titre": "Entre deux montagnes",
+      "texte": "Au nord, la Sainte-Victoire ; au sud, la Sainte-Baume. La maison est entre les deux.",
+      "legende": "Croquis sans échelle"
+    },
+    "paysages": {
+      "titre": "La mer et les collines",
+      "mer": "La mer, à 40 minutes",
+      "merTexte": "Les calanques de Cassis, La Ciotat et la Côte bleue jusqu'à Carry-le-Rouet.",
+      "collines": "Les collines, pour la journée",
+      "collinesTexte": "Les villages du Luberon, le lac de Sainte-Croix et les gorges du Verdon."
+    },
+    "venir": {
+      "titre": "Venir jusqu'à la maison",
+      "train": "En train",
+      "trainTexte": "Gare TGV d'Aix-en-Provence, à 30 minutes.",
+      "avion": "En avion",
+      "avionTexte": "Aéroport de Marseille, à 45 minutes.",
+      "voiture": "En voiture",
+      "voitureTexte": "Parking gratuit sur place."
+    },
+    "fin": {
+      "titre": "Votre semaine en Provence",
+      "texte": "Choisissez vos dates : Isabelle vous répond avec les disponibilités.",
+      "action": "Voir les tarifs"
+    }
+  },
+  "reserver": {
+    "ouverture": {
+      "sur": "Tarifs et réservation",
+      "de": "De",
+      "a": "à",
+      "semaine": "la semaine",
+      "note": "Tarifs 2026, à titre indicatif. Linge, ménage, wi-fi et parking compris.",
+      "info": "Saison 2027 : demandez vos dates"
+    },
+    "tarifs": {
+      "titre": "Les tarifs de saison",
+      "texte": "Tarifs publiés pour la saison 2026, à titre indicatif.",
+      "mois": "Mois",
+      "semaine": "La semaine",
+      "deux": "Deux semaines",
+      "aoutDeux": "4 100 €",
+      "compris": "Compris : linge de maison, ménage, wi-fi, parking. Tarifs 2027 sur demande."
+    },
+    "calendrier": {
+      "titre": "Le calendrier 2026",
+      "texte": "Les semaines publiées pour 2026, aujourd'hui passées.",
+      "s1": "13 – 20 juin",
+      "s2": "8 – 15 août",
+      "s3": "15 – 22 août",
+      "s4": "17 – 24 octobre",
+      "s5": "24 – 31 octobre",
+      "reserve": "Réservée",
+      "libre": "Libre",
+      "passee": "Passée",
+      "saison": "Saison 2027 :",
+      "saisonTexte": "le calendrier n'est pas encore publié. Demandez vos dates, Isabelle vous répond."
+    },
+    "conditions": {
+      "titre": "Les conditions",
+      "nuits": {
+        "t": "Durée",
+        "d": "7 nuits minimum"
+      },
+      "horaires": {
+        "t": "Arrivée et départ",
+        "d": "Arrivée à partir de 11 h, départ avant 11 h"
+      },
+      "personnes": {
+        "t": "Personnes",
+        "d": "6 au plus"
+      },
+      "acompte": {
+        "t": "Acompte",
+        "d": "30 % à la réservation, solde avant l'arrivée"
+      },
+      "caution": {
+        "t": "Caution",
+        "d": "500 €"
+      },
+      "menage": {
+        "t": "Ménage",
+        "d": "Compris"
+      },
+      "fumeurs": {
+        "t": "Tabac",
+        "d": "Maison non-fumeurs"
+      },
+      "animaux": {
+        "t": "Animaux",
+        "d": "Non admis"
+      },
+      "fetes": {
+        "t": "Fêtes",
+        "d": "Interdites"
+      }
+    },
+    "demande": {
+      "titre": "Demander mes dates",
+      "texte": "Trois étapes, une minute : Isabelle vous répond avec les disponibilités et le tarif.",
+      "etapesAria": "Étapes de la demande",
+      "e1": "Vos dates",
+      "e2": "Vous serez",
+      "e3": "Vos coordonnées",
+      "arrivee": "Arrivée",
+      "depart": "Départ",
+      "aideDates": "Sept nuits au moins.",
+      "aidePersonnes": "Six personnes au plus, enfants compris.",
+      "adultes": "Adultes",
+      "enfants": "Enfants",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Message",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "recap": "Votre demande",
+      "rDates": "Dates",
+      "rNuits": "Nuits",
+      "rPersonnes": "Personnes",
+      "rTarif": "Repère 2026",
+      "rTarifVide": "Selon le mois",
+      "recapNote": "Maquette : rien n'est envoyé.",
+      "erreurNuits": "Choisissez au moins 7 nuits.",
+      "erreurDates": "Indiquez une arrivée et un départ.",
+      "erreurPersonnes": "Six personnes au plus."
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "sur": "Contact",
+      "titre": "Isabelle vous répond",
+      "texte": "Une question sur la maison, les dates ou l'arrivée : écrivez-lui.",
+      "info": "Rousset, en Provence (13)"
+    },
+    "moyens": {
+      "titre": "Trois façons de la joindre",
+      "whatsapp": "Le plus simple pour une question rapide.",
+      "telNom": "Téléphone",
+      "tel": "Pour en parler de vive voix.",
+      "emailNom": "E-mail",
+      "email": "Pour une demande détaillée."
+    },
+    "acces": {
+      "titre": "Venir à Rousset",
+      "texte": "Rousset est à 15 minutes d'Aix-en-Provence, dans les Bouches-du-Rhône.",
+      "legende": "Croquis de l'accès, sans échelle",
+      "rousset": {
+        "nom": "Rousset"
+      },
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "temps": "15 min"
+      },
+      "tgv": {
+        "nom": "Gare TGV",
+        "temps": "30 min"
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "temps": "40 min"
+      },
+      "aeroport": {
+        "nom": "Aéroport",
+        "temps": "45 min"
+      }
+    },
+    "question": {
+      "titre": "Une question ?",
+      "texte": "Écrivez quelques mots, Isabelle vous répond.",
+      "nom": "Votre nom",
+      "envoyer": "Envoyer"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page est partie se baigner.",
+    "texte": "Elle n'existe pas, ou plus. La maison, elle, est toujours là.",
+    "retour": "Revenir à l'accueil"
+  }
+}

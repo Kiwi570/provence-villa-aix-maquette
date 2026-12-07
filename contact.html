@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact : écrire à Isabelle · Provence Villa Aix</title>
+<meta name="claude:search" content="Maquette du site d'une maison de vacances avec piscine en Provence, pour six personnes. On y découvre la maison, la région, les tarifs à la semaine et une demande de dates en trois étapes. Couleurs blanc chaux, pierre et bleu bassin, grandes photos et petites animations.">
+<meta name="description" content="WhatsApp, téléphone ou e-mail : Isabelle répond à vos questions sur la maison de Rousset.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://provence-villa-aix-maquette.vercel.app/contact">
+<link rel="alternate" hreflang="fr" href="https://provence-villa-aix-maquette.vercel.app/contact">
+<link rel="alternate" hreflang="en" href="https://provence-villa-aix-maquette.vercel.app/en/contact">
+<link rel="alternate" hreflang="x-default" href="https://provence-villa-aix-maquette.vercel.app/contact">
+<style>:root{--fond:#FAF7F1;--texte:#1F2A2E;--voile-fond:#0F4C5C;--menu-fond:#0F4C5C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Provence Villa Aix">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact : écrire à Isabelle · Provence Villa Aix">
+<meta property="og:description" content="WhatsApp, téléphone ou e-mail : Isabelle répond à vos questions sur la maison de Rousset.">
+<meta property="og:url" content="https://provence-villa-aix-maquette.vercel.app/contact">
+<meta property="og:image" content="https://provence-villa-aix-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter Provence Villa Aix">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":"Description réelle tirée du relevé, à compléter."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="92" height="79"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="230" height="196" data-ouverture-objet>
+  <p class="ouverture-nom">Provence Villa Aix</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Rousset · Provence</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Provence Villa Aix" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="46" height="39"><span>Provence Villa Aix</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/la-maison" data-libelle="La maison">La maison</a></li><li><a href="/la-region" data-libelle="La région">La région</a></li><li><a href="/tarifs-reservation" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/contact" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/tarifs-reservation#demande" data-libelle="Tarifs et réservation">Réserver</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/la-maison" class="menu-lien" data-libelle="La maison">La maison</a></li><li style="--i:2"><a href="/la-region" class="menu-lien" data-libelle="La région">La région</a></li><li style="--i:3"><a href="/tarifs-reservation" class="menu-lien" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683834239">Appeler 06 83 83 42 39</a></p>
+  <p><a class="lien-fleche" href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+  <p><a class="entete-langue" href="/en/contact" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="contact-ouverture" id="debut">
+  <div class="co-image" data-iris-centre><figure class="media " data-grok data-fx="parallaxe" style="--cadrage:35% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/contact-mobile-640.webp 640w, /assets/images/grok/contact-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/contact-1280.webp" srcset="/assets/images/grok/contact-640.webp 640w, /assets/images/grok/contact-1280.webp 1280w, /assets/images/grok/contact-1920.webp 1920w" sizes="100vw" alt="Une vieille clé et son étiquette sur une table de jardin" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure></div>
+  <div class="co-carte">
+    <p class="surtitre bloc-ouverture">Contact</p>
+    <h1 class="co-titre bloc-ouverture">Isabelle vous répond</h1>
+    <p class="bloc-ouverture masque-ecran-bas">Une question sur la maison, les dates ou l&#39;arrivée : écrivez-lui.</p>
+    <div class="co-actions bloc-ouverture">
+      <a class="bouton" href="https://wa.me/33683834239" target="_blank" rel="noopener" data-action-principale>Écrire sur WhatsApp</a>
+      <p class="co-info" data-info-cle>Rousset, en Provence (13)</p>
+    </div>
+  </div>
+</section>
+<section class="moyens" id="joindre" aria-labelledby="moyens-titre">
+  <h2 id="moyens-titre" data-anime="lignes">Trois façons de la joindre</h2>
+  <ul class="moyens-liste" data-anime="cascade">
+    <li><p class="moyen-nom">WhatsApp</p><p>Le plus simple pour une question rapide.</p><a class="lien-fleche" href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></li>
+    <li><p class="moyen-nom">Téléphone</p><p>Pour en parler de vive voix.</p><a class="lien-fleche" href="tel:+33683834239">06 83 83 42 39</a></li>
+    <li><p class="moyen-nom">E-mail</p><p>Pour une demande détaillée.</p><a class="lien-fleche moyen-email" href="mailto:contact@provencevillaaix.fr">contact@provencevillaaix.fr</a></li>
+  </ul>
+</section>
+<section class="acces fond-pierre" id="acces" aria-labelledby="acces-titre">
+  <div class="acces-tete">
+    <h2 id="acces-titre" data-anime="lignes">Venir à Rousset</h2>
+    <p data-anime>Rousset est à 15 minutes d&#39;Aix-en-Provence, dans les Bouches-du-Rhône.</p>
+    <ul class="acces-liste" data-anime="cascade">
+      <li><strong>15 min</strong> Aix-en-Provence</li><li><strong>30 min</strong> Gare TGV</li><li><strong>40 min</strong> Marseille</li><li><strong>45 min</strong> Aéroport</li>
+    </ul>
+  </div>
+  <figure class="acces-figure" data-visuel><div class="acces-carte">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" class="acces-mer"><path d="M0 86 C 10 82, 22 84, 30 88 S 44 92, 52 90 S 62 94, 70 96 L 70 100 L 0 100 Z"/></svg>
+    <span class="acces-lieu acces-lieu--rousset" style="left:79.4%;top:33.4%"><i></i><span>Rousset</span></span><span class="acces-lieu acces-lieu--aix" style="left:51.9%;top:20.3%"><i></i><span>Aix-en-Provence</span></span><span class="acces-lieu acces-lieu--tgv" style="left:31.3%;top:41.4%"><i></i><span>Gare TGV</span></span><span class="acces-lieu acces-lieu--aeroport" style="left:15.1%;top:46.0%"><i></i><span>Aéroport</span></span><span class="acces-lieu acces-lieu--marseille" style="left:39.7%;top:86.9%"><i></i><span>Marseille</span></span>
+    <span class="acces-onde" data-effet="onde-de-rousset" data-boucle-css style="left:79.4%;top:33.4%" aria-hidden="true"></span>
+    </div>
+    <figcaption>Croquis de l&#39;accès, sans échelle</figcaption>
+  </figure>
+</section>
+<section class="question" id="question" aria-labelledby="question-titre">
+  <div>
+    <h2 id="question-titre" data-anime="lignes">Une question ?</h2>
+    <p data-anime>Écrivez quelques mots, Isabelle vous répond.</p>
+  </div>
+  <form class="formulaire question-form" data-formulaire action="#" novalidate data-anime>
+    <div class="champ"><label for="q-nom">Votre nom</label><input id="q-nom" name="nom" autocomplete="name" required></div>
+    <div class="champ"><label for="q-email">E-mail</label><input id="q-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="champ"><label for="q-message">Message</label><textarea id="q-message" name="message" rows="4" required></textarea></div>
+    <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+    <button type="submit" class="bouton">Envoyer</button>
+    <p data-message-envoi role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-complet-clair.svg" alt="Provence Villa Aix" width="72" height="89">
+      <p>Maison de vacances avec piscine pour six personnes, entre la Sainte-Victoire et la Sainte-Baume.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/la-maison" data-libelle="La maison">La maison</a></li><li><a href="/la-region" data-libelle="La région">La région</a></li><li><a href="/tarifs-reservation" data-libelle="Tarifs et réservation">Tarifs et réservation</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Rousset, en Provence (13)</strong></p>
+      <ul>
+        <li><a href="tel:+33683834239">06 83 83 42 39</a></li>
+        <li><a href="https://wa.me/33683834239" target="_blank" rel="noopener">Écrire sur WhatsApp</a></li>
+        <li><a href="mailto:contact@provencevillaaix.fr">contact@provencevillaaix.fr</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : formulaires simulés, rien n&#39;est envoyé.</p><p>© 2026 Provence Villa Aix</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683834239">Appeler</a>
+  <a class="bouton" href="/tarifs-reservation#demande" data-libelle="Tarifs et réservation">Réserver</a>
+</div>
+</body>
+</html>

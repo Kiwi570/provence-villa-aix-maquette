@@ -1,0 +1,240 @@
+[
+  {
+    "source": "recu/site/logo.png",
+    "nom": "logo",
+    "role": "logo",
+    "alt": "Provence Villa Aix"
+  },
+  {
+    "source": "recu/site/idealement-situee-coeur-charmant.jpg",
+    "nom": "terrasse",
+    "role": "ouverture",
+    "beaute": 4,
+    "mobile": true,
+    "zone_texte": "gauche",
+    "page": "accueil",
+    "alt": "La terrasse sous la pergola, fauteuils et table, vue sur les pins et la montagne"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-privee-4.jpg",
+    "nom": "piscine",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "La piscine derrière sa clôture en bois, au milieu du jardin"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-privee-3.jpg",
+    "nom": "jardin-piscine",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "Le jardin vert et la piscine clôturée"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-privee-2.jpg",
+    "nom": "jardin-escalier",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "L'escalier de pierre du jardin, près de la piscine"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-privee.jpg",
+    "nom": "jardin",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "Le jardin, ses arbres et la piscine en contrebas"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-5.jpg",
+    "nom": "sejour",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "page": "maison",
+    "alt": "Le séjour : canapé, fauteuils et table basse"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-6.jpg",
+    "nom": "salle-a-manger",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "La grande table et la cuisine ouverte, avec le poêle"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-7.jpg",
+    "nom": "piece-de-vie",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "La pièce de vie vue depuis l'escalier"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-2.jpg",
+    "nom": "chambre-blanche",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "Une chambre claire, lit double et placard"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-8.jpg",
+    "nom": "chambre-rose",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "Une chambre au mur rose, lit double"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-9.jpg",
+    "nom": "chambre-fenetre",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "Une pièce lumineuse avec banquette-lit sous la fenêtre"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-3.jpg",
+    "nom": "salle-de-bain",
+    "role": "galerie",
+    "ratio": "4:3",
+    "beaute": 3,
+    "alt": "La salle de bain en mosaïque"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-15.jpg",
+    "nom": "cuisine",
+    "role": "vignette",
+    "ratio": "4:3",
+    "beaute": 2,
+    "alt": "La cuisine équipée"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-16.jpg",
+    "nom": "facade",
+    "role": "vignette",
+    "ratio": "3:4",
+    "beaute": 2,
+    "alt": "La façade blanche aux volets bruns, entre les arbres"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset-4.jpg",
+    "nom": "baie",
+    "role": "ouverture",
+    "beaute": 4,
+    "mobile": true,
+    "zone_texte": "haut",
+    "page": "region",
+    "alt": "Une baie de la côte, eau turquoise et bateaux au mouillage"
+  },
+  {
+    "source": "recu/site/maison-vacances-piscine-rousset.jpg",
+    "nom": "lavande",
+    "role": "carte-service",
+    "beaute": 4,
+    "alt": "Un champ de lavande en fleur"
+  },
+  {
+    "source": "recu/grok/g-soir.jpg",
+    "nom": "grok/soir",
+    "role": "section-fond",
+    "beaute": 4,
+    "mobile": true,
+    "zone_texte": "gauche",
+    "page": "Accueil",
+    "emplacement": "Le soir, avis des hôtes (fond plein cadre, texte à gauche)",
+    "priorite": "Indispensable",
+    "consigne_scene": "A chilled glass of rosé wine and a folded linen napkin resting on a warm limestone wall ledge at golden hour, umbrella pine silhouettes softly blurred beyond, wide calm empty space on the left half",
+    "alt": "Un verre de rosé sur un muret de pierre au soleil couchant"
+  },
+  {
+    "source": "recu/grok/g-aix.jpg",
+    "nom": "grok/aix",
+    "role": "carte-service",
+    "beaute": 4,
+    "page": "Accueil et La région",
+    "emplacement": "Carte « Aix-en-Provence, 15 min »",
+    "priorite": "Indispensable",
+    "consigne_scene": "a shaded old-town square in Provence with tall plane trees and a small moss-covered stone fountain, warm stone façades, empty, calm atmospheric mood image, nobody",
+    "alt": "Une place ombragée de platanes et sa petite fontaine"
+  },
+  {
+    "source": "recu/grok/g-port.jpg",
+    "nom": "grok/port",
+    "role": "carte-service",
+    "beaute": 5,
+    "page": "Accueil et La région",
+    "emplacement": "Carte « Marseille, 40 min »",
+    "priorite": "Conseillée",
+    "consigne_scene": "small traditional painted wooden fishing boats moored in a calm Mediterranean harbour, pastel waterfront softly blurred, calm atmospheric mood image, nobody",
+    "alt": "Barques de pêche dans un petit port"
+  },
+  {
+    "source": "recu/grok/g-crique.jpg",
+    "nom": "grok/crique",
+    "role": "carte-service",
+    "beaute": 5,
+    "page": "Accueil et La région",
+    "emplacement": "Carte « Les calanques, 40 à 45 min »",
+    "priorite": "Indispensable",
+    "consigne_scene": "a narrow white limestone cove with clear turquoise water, seen from a pine-covered cliff top, a few pine branches in the foreground, calm atmospheric mood image, nobody",
+    "alt": "Une crique de calcaire blanc et d'eau turquoise vue depuis les pins"
+  },
+  {
+    "source": "recu/grok/g-tarifs.jpg",
+    "source_mobile": "recu/grok/g-tarifs-mobile.jpg",
+    "nom": "grok/tarifs",
+    "role": "ouverture",
+    "beaute": 4,
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "Tarifs et réservation",
+    "emplacement": "Ouverture de la page",
+    "priorite": "Indispensable",
+    "consigne_scene": "Top view of a folded striped beach towel, a straw hat and a paperback book on a teak sun lounger at the edge of turquoise pool water, sun ripples on the water, nobody",
+    "alt": "Serviette, chapeau de paille et livre au bord d'une piscine"
+  },
+  {
+    "source": "recu/grok/g-contact.jpg",
+    "source_mobile": "recu/grok/g-contact-mobile.jpg",
+    "nom": "grok/contact",
+    "role": "ouverture",
+    "beaute": 4,
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "Contact",
+    "emplacement": "Ouverture de la page",
+    "priorite": "Indispensable",
+    "consigne_scene": "An old iron door key with a blank linen tag lying on a sunlit weathered wooden garden table, dappled shade of an olive tree, a sprig of lavender beside it, lots of empty space",
+    "alt": "Une vieille clé et son étiquette sur une table de jardin"
+  },
+  {
+    "source": "recu/grok/g-linge.jpg",
+    "nom": "grok/linge",
+    "role": "section-fond",
+    "beaute": 4,
+    "mobile": true,
+    "zone_texte": "gauche",
+    "gabarit": "texture",
+    "page": "La maison",
+    "emplacement": "Fond de la bande « Linge, ménage et climatisation compris »",
+    "priorite": "Conseillée",
+    "alt": "Du linge de lin clair dans la lumière du matin"
+  },
+  {
+    "source": "recu/grok/g-404.jpg",
+    "nom": "grok/page-404",
+    "role": "404",
+    "beaute": 4,
+    "mobile": true,
+    "zone_texte": "haut",
+    "page": "404",
+    "emplacement": "Ouverture de la page 404",
+    "priorite": "Indispensable",
+    "consigne_scene": "A single coral-coloured inflatable swim ring floating alone on calm turquoise pool water, seen from directly above, soft sun ripples, wide empty water around it, nobody",
+    "alt": "Une bouée seule sur l'eau turquoise"
+  }
+]

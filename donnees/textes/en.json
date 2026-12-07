@@ -1,0 +1,463 @@
+{
+  "commun": {
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "fermer": "Close",
+    "langueAutre": "Version française",
+    "actionEntete": "Book",
+    "appeler": "Call",
+    "whatsapp": "Message on WhatsApp",
+    "sommaire": "Contents",
+    "confort": "The house",
+    "retourHaut": "Back to top",
+    "maquette": "Mock-up: forms are simulated, nothing is sent.",
+    "mentions": "Legal notice · Privacy policy: to be completed",
+    "evitement": "Skip to content",
+    "mentionIa": "AI-generated illustration",
+    "pause": "Pause",
+    "lecture": "Play",
+    "introLigne": "Rousset · Provence",
+    "pied": "Holiday house with a pool for six, between Sainte-Victoire and Sainte-Baume.",
+    "demander": "Ask for my dates",
+    "adresse": "Rousset, Provence (13)"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Provence Villa Aix: house with a pool in Rousset, near Aix-en-Provence",
+      "description": "A 140 m² holiday house for 6 in Rousset: 3 bedrooms, fenced 7 × 4 m pool, terrace under a pergola. Aix is 15 minutes away.",
+      "nav": "Home",
+      "partageAlt": "The terrace under the pergola at Provence Villa Aix, looking out over the pines",
+      "accroche": "A house, a pool, Provence all around"
+    },
+    "maison": {
+      "titre": "The house: 140 m², three bedrooms, sleeps six · Provence Villa Aix",
+      "description": "Living room with open kitchen, three bedrooms including two connecting ones, bathroom, shower room, air conditioning. Linen and cleaning included.",
+      "nav": "The house",
+      "partageAlt": "The living room and open kitchen",
+      "accroche": "140 m², three bedrooms"
+    },
+    "region": {
+      "titre": "The area: Aix in 15 minutes, the calanques in 40 · Provence Villa Aix",
+      "description": "From Rousset: Aix-en-Provence, Marseille, the Cassis calanques, the Côte Bleue, the Luberon and the Verdon. TGV station 30 minutes away, airport 45.",
+      "nav": "The area",
+      "partageAlt": "A turquoise bay on the Provence coast",
+      "accroche": "Everything within reach of the pool"
+    },
+    "reserver": {
+      "titre": "Rates and booking · Provence Villa Aix",
+      "description": "Weekly rates, terms of stay and date requests for the house with a pool in Rousset.",
+      "nav": "Rates and booking",
+      "partageAlt": "Rates and booking at Provence Villa Aix",
+      "accroche": "One week, at least"
+    },
+    "contact": {
+      "titre": "Contact: write to Isabelle · Provence Villa Aix",
+      "description": "WhatsApp, phone or email: Isabelle answers your questions about the house in Rousset.",
+      "nav": "Contact",
+      "partageAlt": "Contact Provence Villa Aix",
+      "accroche": "Isabelle will answer"
+    },
+    "404": {
+      "titre": "Page not found · Provence Villa Aix",
+      "description": "This page has gone for a swim.",
+      "nav": "Page not found",
+      "partageAlt": "Page not found",
+      "accroche": "Page not found"
+    }
+  },
+  "img": {
+    "sejour": "The living room: sofa, armchairs and coffee table",
+    "salleAManger": "The large table and the open kitchen, with the stove",
+    "chambreRose": "One of the bedrooms, double bed against a pink wall",
+    "piscine": "The real pool, behind its wooden fence, in the garden",
+    "soir": "A glass of rosé on a stone wall at sunset",
+    "pieceDeVie": "The living area seen from the stairs",
+    "jardinPiscine": "The garden and the fenced pool",
+    "chambreBlanche": "A bright bedroom, double bed and wardrobe",
+    "chambreFenetre": "A bright room with a daybed under the window",
+    "salleDeBain": "The mosaic bathroom",
+    "linge": "Light linen in the morning sun",
+    "jardinEscalier": "The stone steps in the garden",
+    "baie": "A bay on the coast, turquoise water and moored boats",
+    "tarifs": "Towel, straw hat and book by a pool",
+    "contact": "An old key and its tag on a garden table",
+    "page404": "A lone swim ring on turquoise water"
+  },
+  "tarifs": {
+    "juin": {
+      "mois": "June",
+      "prix": "€1,700"
+    },
+    "aout": {
+      "mois": "August",
+      "prix": "€2,100",
+      "deux": "€4,100 for two weeks"
+    },
+    "octobre": {
+      "mois": "October",
+      "prix": "€1,000"
+    },
+    "parSemaine": "per week"
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Rousset, near Aix-en-Provence",
+      "titre1": "A house,",
+      "titre2": "a pool,",
+      "titre3": "Provence all around",
+      "texte": "140 m² for six, between Sainte-Victoire and Sainte-Baume. Isabelle rents it by the week.",
+      "action": "Ask for my dates",
+      "lien": "See the house",
+      "info": "Sleeps 6 · 3 bedrooms · 7 × 4 m pool",
+      "alt": "The terrace under the pergola, armchairs and table, looking out over the pines and the mountain"
+    },
+    "maison": {
+      "sur": "Morning · the house",
+      "titre": "Three bedrooms, sleeps six",
+      "texte": "A large living room with an open kitchen, a TV room, a bathroom, a shower room and two toilets. Air conditioning, wi-fi, linen and cleaning included.",
+      "lien": "See the house",
+      "lits": "The beds, to scale",
+      "lit1": "Double bedroom",
+      "lit2": "Connecting bedroom",
+      "lit3": "Connecting bedroom",
+      "communicantes": "Two connecting bedrooms: handy for families.",
+      "photosAria": "Photos of the house"
+    },
+    "bassin": {
+      "sur": "Noon · the pool",
+      "titre": "Touch the water.",
+      "texte1": "It is yours all week long.",
+      "indiceSouris": "Move your mouse over the water",
+      "indiceDoigt": "Touch the water",
+      "sur2": "The pool",
+      "titre2": "7 × 4 m, 1.15 m deep",
+      "texte2": "Seven metres long, four wide, one metre fifteen deep.",
+      "sur3": "Around it",
+      "titre3": "Fenced all around",
+      "texte3": "And for shade, the 25 m² terrace under its pergola.",
+      "longueur": "7 m",
+      "largeur": "4 m",
+      "profondeur": "1.15 m",
+      "fin": "The real one, in the garden.",
+      "action": "See the weeks",
+      "mention": "Drawing to the pool's dimensions"
+    },
+    "escapades": {
+      "sur": "Afternoon · day trips",
+      "titre": "Aix, the sea, the hills",
+      "texte": "Driving times from the house, as given by Isabelle.",
+      "a": "to",
+      "journee": "For the day",
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "texte": "Its squares, markets and fountains.",
+        "alt": "A square shaded by plane trees, with its small fountain"
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "texte": "The Old Port and the city by the water.",
+        "alt": "Fishing boats in a small harbour"
+      },
+      "calanques": {
+        "nom": "The calanques and the sea",
+        "texte": "Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet.",
+        "alt": "A white limestone cove with turquoise water, seen through the pines"
+      },
+      "plusloin": {
+        "nom": "The Luberon and the Verdon",
+        "texte": "Luberon villages, Lake Sainte-Croix, the gorges.",
+        "alt": "A field of lavender in bloom"
+      },
+      "acces": "Aix TGV station 30 min · Marseille airport 45 min",
+      "lien": "The area"
+    },
+    "avis": {
+      "sur": "Evening · the guests",
+      "titre": "What they say",
+      "note": "5/5 on HomeExchange, where Isabelle has been hosting for nearly nine years.",
+      "a1": "Very pleasant house, perfectly located to explore the region.",
+      "a2": "Excellent family stay in a peaceful and comfortable home.",
+      "a3": "Wonderful welcome and beautiful Provençal surroundings."
+    },
+    "semaines": {
+      "sur": "The weeks",
+      "titre": "One week, at least",
+      "texte": "2026 rates, for reference: linen, cleaning, wi-fi and parking included.",
+      "saison": "2027 season: ask for your dates.",
+      "conditions": "Seven nights minimum, check-in from 11 am, check-out before 11 am.",
+      "lien": "Rates and terms"
+    },
+    "fin": {
+      "titre1": "Your 2027 dates,",
+      "titre2": "at the house",
+      "texte": "Tell Isabelle when you are coming and how many you will be: she will reply with availability and the rate.",
+      "action": "Ask for my dates"
+    }
+  },
+  "maison": {
+    "ouverture": {
+      "sur": "The house",
+      "titre": "140 m², three bedrooms, sleeps six",
+      "texte": "A family house in Rousset, with its garden, its terrace under a pergola and its pool.",
+      "info": "Air conditioning · wi-fi · linen and cleaning included"
+    },
+    "vie": {
+      "titre": "The living spaces",
+      "texte": "A large living room with an open kitchen, and a separate TV room for the evenings.",
+      "sejour": "The living room",
+      "salleAManger": "The large table and the open kitchen",
+      "pieceDeVie": "Seen from the stairs",
+      "jardinPiscine": "And outside, the garden"
+    },
+    "chambres": {
+      "titre": "Three bedrooms",
+      "texte": "One double bedroom and two connecting bedrooms: six people at most.",
+      "planAria": "The three beds to scale: 160 × 200 cm, 160 × 200 cm and 140 × 200 cm",
+      "lit1": "Double bedroom",
+      "lit2": "Connecting bedroom",
+      "lit3": "Connecting bedroom",
+      "photosAria": "Photos of the bedrooms"
+    },
+    "eaux": {
+      "titre": "Two bathrooms",
+      "sdb": "bathroom",
+      "sde": "shower room",
+      "wc": "separate toilets"
+    },
+    "compris": {
+      "titre": "Included in the week",
+      "clim": "Air conditioning",
+      "wifi": "Free wi-fi",
+      "linge": "Household linen",
+      "menage": "Cleaning",
+      "parking": "Free parking",
+      "tele": "TV room"
+    },
+    "dehors": {
+      "titre": "Outside",
+      "texte": "A private 25 m² terrace under a pergola, a garden and a fenced 7 × 4 m pool.",
+      "lien": "Touch the water"
+    },
+    "fin": {
+      "titre": "Seven nights at least, six people at most."
+    }
+  },
+  "region": {
+    "ouverture": {
+      "sur": "The area",
+      "titre": "Everything within reach of the pool",
+      "texte": "Rousset lies between Sainte-Victoire and Sainte-Baume: Aix on one side, the sea on the other.",
+      "info": "Aix 15 min · calanques 40-45 min"
+    },
+    "route": {
+      "titre": "By driving time",
+      "texte": "From the house, by car, as given by Isabelle.",
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "texte": "The nearest town, its markets and squares."
+      },
+      "tgv": {
+        "nom": "Aix-en-Provence TGV station",
+        "texte": "To arrive by train."
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "texte": "The Old Port and the waterfront districts."
+      },
+      "mer": {
+        "nom": "Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet",
+        "texte": "The calanques, beaches and small harbours."
+      },
+      "aeroport": {
+        "nom": "Marseille airport",
+        "texte": "To arrive by plane."
+      },
+      "journee": {
+        "nom": "The Luberon, Lake Sainte-Croix, the Verdon gorges",
+        "texte": "Further away, for a whole day."
+      }
+    },
+    "montagnes": {
+      "titre": "Between two mountains",
+      "texte": "To the north, Sainte-Victoire; to the south, Sainte-Baume. The house sits between them.",
+      "legende": "Sketch, not to scale"
+    },
+    "paysages": {
+      "titre": "The sea and the hills",
+      "mer": "The sea, 40 minutes away",
+      "merTexte": "The Cassis calanques, La Ciotat and the Côte Bleue as far as Carry-le-Rouet.",
+      "collines": "The hills, for the day",
+      "collinesTexte": "Luberon villages, Lake Sainte-Croix and the Verdon gorges."
+    },
+    "venir": {
+      "titre": "Getting to the house",
+      "train": "By train",
+      "trainTexte": "Aix-en-Provence TGV station, 30 minutes away.",
+      "avion": "By plane",
+      "avionTexte": "Marseille airport, 45 minutes away.",
+      "voiture": "By car",
+      "voitureTexte": "Free parking on site."
+    },
+    "fin": {
+      "titre": "Your week in Provence",
+      "texte": "Choose your dates: Isabelle will reply with availability.",
+      "action": "See the rates"
+    }
+  },
+  "reserver": {
+    "ouverture": {
+      "sur": "Rates and booking",
+      "de": "From",
+      "a": "to",
+      "semaine": "per week",
+      "note": "2026 rates, for reference. Linen, cleaning, wi-fi and parking included.",
+      "info": "2027 season: ask for your dates"
+    },
+    "tarifs": {
+      "titre": "Seasonal rates",
+      "texte": "Rates published for the 2026 season, for reference.",
+      "mois": "Month",
+      "semaine": "Per week",
+      "deux": "Two weeks",
+      "aoutDeux": "€4,100",
+      "compris": "Included: household linen, cleaning, wi-fi, parking. 2027 rates on request."
+    },
+    "calendrier": {
+      "titre": "The 2026 calendar",
+      "texte": "The weeks published for 2026, now past.",
+      "s1": "13 – 20 June",
+      "s2": "8 – 15 August",
+      "s3": "15 – 22 August",
+      "s4": "17 – 24 October",
+      "s5": "24 – 31 October",
+      "reserve": "Booked",
+      "libre": "Available",
+      "passee": "Past",
+      "saison": "2027 season:",
+      "saisonTexte": "the calendar is not published yet. Ask for your dates and Isabelle will reply."
+    },
+    "conditions": {
+      "titre": "Terms",
+      "nuits": {
+        "t": "Length of stay",
+        "d": "7 nights minimum"
+      },
+      "horaires": {
+        "t": "Check-in and check-out",
+        "d": "Check-in from 11 am, check-out before 11 am"
+      },
+      "personnes": {
+        "t": "Guests",
+        "d": "6 at most"
+      },
+      "acompte": {
+        "t": "Deposit",
+        "d": "30% on booking, balance before arrival"
+      },
+      "caution": {
+        "t": "Security deposit",
+        "d": "€500"
+      },
+      "menage": {
+        "t": "Cleaning",
+        "d": "Included"
+      },
+      "fumeurs": {
+        "t": "Smoking",
+        "d": "Non-smoking house"
+      },
+      "animaux": {
+        "t": "Pets",
+        "d": "Not allowed"
+      },
+      "fetes": {
+        "t": "Parties",
+        "d": "Not allowed"
+      }
+    },
+    "demande": {
+      "titre": "Ask for my dates",
+      "texte": "Three steps, one minute: Isabelle will reply with availability and the rate.",
+      "etapesAria": "Request steps",
+      "e1": "Your dates",
+      "e2": "Your party",
+      "e3": "Your details",
+      "arrivee": "Arrival",
+      "depart": "Departure",
+      "aideDates": "Seven nights at least.",
+      "aidePersonnes": "Six people at most, children included.",
+      "adultes": "Adults",
+      "enfants": "Children",
+      "prenom": "First name",
+      "nom": "Last name",
+      "email": "Email",
+      "tel": "Phone",
+      "message": "Message",
+      "suivant": "Continue",
+      "precedent": "Back",
+      "envoyer": "Send the request",
+      "donnees": "Your details are only used to answer your request. Privacy policy: to be completed.",
+      "recap": "Your request",
+      "rDates": "Dates",
+      "rNuits": "Nights",
+      "rPersonnes": "Guests",
+      "rTarif": "2026 guide",
+      "rTarifVide": "Depends on the month",
+      "recapNote": "Mock-up: nothing is sent.",
+      "erreurNuits": "Choose at least 7 nights.",
+      "erreurDates": "Enter an arrival and a departure date.",
+      "erreurPersonnes": "Six people at most."
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "sur": "Contact",
+      "titre": "Isabelle will answer",
+      "texte": "A question about the house, the dates or your arrival: write to her.",
+      "info": "Rousset, Provence (13)"
+    },
+    "moyens": {
+      "titre": "Three ways to reach her",
+      "whatsapp": "The easiest for a quick question.",
+      "telNom": "Phone",
+      "tel": "To talk it through.",
+      "emailNom": "Email",
+      "email": "For a detailed request."
+    },
+    "acces": {
+      "titre": "Getting to Rousset",
+      "texte": "Rousset is 15 minutes from Aix-en-Provence, in the Bouches-du-Rhône.",
+      "legende": "Access sketch, not to scale",
+      "rousset": {
+        "nom": "Rousset"
+      },
+      "aix": {
+        "nom": "Aix-en-Provence",
+        "temps": "15 min"
+      },
+      "tgv": {
+        "nom": "TGV station",
+        "temps": "30 min"
+      },
+      "marseille": {
+        "nom": "Marseille",
+        "temps": "40 min"
+      },
+      "aeroport": {
+        "nom": "Airport",
+        "temps": "45 min"
+      }
+    },
+    "question": {
+      "titre": "A question?",
+      "texte": "Write a few words and Isabelle will reply.",
+      "nom": "Your name",
+      "envoyer": "Send"
+    }
+  },
+  "introuvable": {
+    "titre": "This page has gone for a swim.",
+    "texte": "It does not exist, or no longer. The house is still here.",
+    "retour": "Back to the home page"
+  }
+}

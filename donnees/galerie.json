@@ -1,0 +1,6 @@
+[
+  { "image": "grok/salle-1", "titre": { "fr": "Première salle", "en": "First room" }, "texte": { "fr": "Légende d'exemple, à compléter.", "en": "Sample caption, to be completed." }, "cadrage": "50% 40%" },
+  { "image": "grok/salle-2", "titre": { "fr": "Deuxième salle", "en": "Second room" }, "texte": { "fr": "Légende d'exemple, à compléter.", "en": "Sample caption, to be completed." }, "cadrage": "50% 50%" },
+  { "image": "grok/salle-3", "titre": { "fr": "Troisième salle", "en": "Third room" }, "texte": { "fr": "Légende d'exemple, à compléter.", "en": "Sample caption, to be completed." }, "cadrage": "40% 50%" },
+  { "image": "grok/salle-4", "titre": { "fr": "Quatrième salle", "en": "Fourth room" }, "texte": { "fr": "Légende d'exemple, à compléter.", "en": "Sample caption, to be completed." }, "cadrage": "60% 50%" }
+]

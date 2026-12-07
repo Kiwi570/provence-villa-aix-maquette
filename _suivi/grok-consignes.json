@@ -1,0 +1,144 @@
+{
+  "client": "provence-villa-aix",
+  "activite": "hébergement",
+  "direction": "L'heure du bain",
+  "date": "2026-12-07T14:51:57.224Z",
+  "images": [
+    {
+      "nom": "soir",
+      "fichier": "g-soir.jpg",
+      "page": "Accueil",
+      "emplacement": "Le soir, avis des hôtes (fond plein cadre, texte à gauche)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A chilled glass of rosé wine and a folded linen napkin resting on a warm limestone wall ledge at golden hour, umbrella pine silhouettes softly blurred beyond, wide calm empty space on the left half. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "aix",
+      "fichier": "g-aix.jpg",
+      "page": "Accueil et La région",
+      "emplacement": "Carte « Aix-en-Provence, 15 min »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A shaded old-town square in Provence with tall plane trees and a small moss-covered stone fountain, warm stone façades, empty, calm atmospheric mood image, nobody. Landscape composition, aspect ratio 3:2. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "port",
+      "fichier": "g-port.jpg",
+      "page": "Accueil et La région",
+      "emplacement": "Carte « Marseille, 40 min »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Small traditional painted wooden fishing boats moored in a calm Mediterranean harbour, pastel waterfront softly blurred, calm atmospheric mood image, nobody. Landscape composition, aspect ratio 3:2. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "crique",
+      "fichier": "g-crique.jpg",
+      "page": "Accueil et La région",
+      "emplacement": "Carte « Les calanques, 40 à 45 min »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A narrow white limestone cove with clear turquoise water, seen from a pine-covered cliff top, a few pine branches in the foreground, calm atmospheric mood image, nobody. Landscape composition, aspect ratio 3:2. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "tarifs",
+      "fichier": "g-tarifs.jpg",
+      "page": "Tarifs et réservation",
+      "emplacement": "Ouverture de la page (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite",
+        "paysage qui dérive"
+      ],
+      "consigne": "Top view of a folded striped beach towel, a straw hat and a paperback book on a teak sun lounger at the edge of turquoise pool water, sun ripples on the water, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "tarifs",
+      "fichier": "g-tarifs-mobile.jpg",
+      "page": "Tarifs et réservation",
+      "emplacement": "Ouverture de la page (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite",
+        "paysage qui dérive"
+      ],
+      "consigne": "Top view of a folded striped beach towel, a straw hat and a paperback book on a teak sun lounger at the edge of turquoise pool water, sun ripples on the water, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact",
+      "fichier": "g-contact.jpg",
+      "page": "Contact",
+      "emplacement": "Ouverture de la page (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An old iron door key with a blank linen tag lying on a sunlit weathered wooden garden table, dappled shade of an olive tree, a sprig of lavender beside it, lots of empty space. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact",
+      "fichier": "g-contact-mobile.jpg",
+      "page": "Contact",
+      "emplacement": "Ouverture de la page (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An old iron door key with a blank linen tag lying on a sunlit weathered wooden garden table, dappled shade of an olive tree, a sprig of lavender beside it, lots of empty space. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "linge",
+      "fichier": "g-linge.jpg",
+      "page": "La maison",
+      "emplacement": "Fond de la bande « Linge, ménage et climatisation compris »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Close-up of soft natural linen draped in gentle folds on warm limestone, sun-bleached linen, terracotta tiles and pine needles, morning light crossing it with delicate leaf shadows, lots of calm negative space. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "g-404.jpg",
+      "page": "404",
+      "emplacement": "Ouverture de la page 404",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single coral-coloured inflatable swim ring floating alone on calm turquoise pool water, seen from directly above, soft sun ripples, wide empty water around it, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Contemporary editorial hospitality photography, quiet and slow, sunny, slow and relaxed Provençal summer holiday mood, palette of lime-washed white, warm limestone beige, deep pool teal and terracotta tile accents, warm late-afternoon Mediterranean sunlight with soft long shadows, tactile warm limestone, sun-bleached linen, terracotta tiles and pine needles, set in Provence, between the pine-covered hills near Aix and the nearby Mediterranean coast on a hot early-summer afternoon, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

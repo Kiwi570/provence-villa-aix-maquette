@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rates and booking · Provence Villa Aix</title>
+<meta name="claude:search" content="Maquette du site d'une maison de vacances avec piscine en Provence, pour six personnes. On y découvre la maison, la région, les tarifs à la semaine et une demande de dates en trois étapes. Couleurs blanc chaux, pierre et bleu bassin, grandes photos et petites animations.">
+<meta name="description" content="Weekly rates, terms of stay and date requests for the house with a pool in Rousset.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://provence-villa-aix-maquette.vercel.app/en/tarifs-reservation">
+<link rel="alternate" hreflang="fr" href="https://provence-villa-aix-maquette.vercel.app/tarifs-reservation">
+<link rel="alternate" hreflang="en" href="https://provence-villa-aix-maquette.vercel.app/en/tarifs-reservation">
+<link rel="alternate" hreflang="x-default" href="https://provence-villa-aix-maquette.vercel.app/tarifs-reservation">
+<style>:root{--fond:#FAF7F1;--texte:#1F2A2E;--voile-fond:#0F4C5C;--menu-fond:#0F4C5C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Provence Villa Aix">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Rates and booking · Provence Villa Aix">
+<meta property="og:description" content="Weekly rates, terms of stay and date requests for the house with a pool in Rousset.">
+<meta property="og:url" content="https://provence-villa-aix-maquette.vercel.app/en/tarifs-reservation">
+<meta property="og:image" content="https://provence-villa-aix-maquette.vercel.app/assets/partage/reserver-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rates and booking at Provence Villa Aix">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":"Real description from the survey, to be completed."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="92" height="79"><span data-voile-libelle>Rates and booking</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="230" height="196" data-ouverture-objet>
+  <p class="ouverture-nom">Provence Villa Aix</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Rousset · Provence</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Provence Villa Aix" data-libelle="Home">
+      <img src="/assets/images/logo.svg" alt="" width="46" height="39"><span>Provence Villa Aix</span>
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/la-maison" data-libelle="The house">The house</a></li><li><a href="/en/la-region" data-libelle="The area">The area</a></li><li><a href="/en/tarifs-reservation" data-libelle="Rates and booking" aria-current="page">Rates and booking</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/tarifs-reservation" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/tarifs-reservation#demande" data-libelle="Rates and booking">Book</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/la-maison" class="menu-lien" data-libelle="The house">The house</a></li><li style="--i:2"><a href="/en/la-region" class="menu-lien" data-libelle="The area">The area</a></li><li style="--i:3"><a href="/en/tarifs-reservation" class="menu-lien" data-libelle="Rates and booking" aria-current="page">Rates and booking</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683834239">Call 06 83 83 42 39</a></p>
+  <p><a class="lien-fleche" href="https://wa.me/33683834239" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+  <p><a class="entete-langue" href="/tarifs-reservation" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tarifs-ouverture" id="debut">
+  <div class="to-texte">
+    <p class="surtitre bloc-ouverture">Rates and booking</p>
+    <h1 class="to-titre bloc-ouverture"><span class="to-de">From</span> <span class="to-prix" data-effet="prix-qui-montent" data-vers="1000">€1,000</span> <span class="to-de">to</span> <span class="to-prix" data-effet="prix-qui-montent" data-vers="2100">€2,100</span> <span class="to-de">per week</span></h1>
+    <p class="to-note bloc-ouverture">2026 rates, for reference. Linen, cleaning, wi-fi and parking included.</p>
+    <div class="to-actions bloc-ouverture">
+      <a class="bouton" href="#demande" data-action-principale>Ask for my dates</a>
+      <p class="to-info" data-info-cle>2027 season: ask for your dates</p>
+    </div>
+  </div>
+  <div class="to-image" data-iris-centre><figure class="media " data-grok style="--cadrage:74% 42%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/tarifs-mobile-640.webp 640w, /assets/images/grok/tarifs-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/grok/tarifs-1280.webp" srcset="/assets/images/grok/tarifs-640.webp 640w, /assets/images/grok/tarifs-1280.webp 1280w, /assets/images/grok/tarifs-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 42vw" alt="Towel, straw hat and book by a pool" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure></div>
+</section>
+<section class="grille-tarifs" id="tarifs" aria-labelledby="gt-titre">
+  <h2 id="gt-titre" data-anime="lignes">Seasonal rates</h2>
+  <p class="gt-note" data-anime>Rates published for the 2026 season, for reference.</p>
+  <table class="gt-table" data-anime>
+    <thead><tr><th scope="col">Month</th><th scope="col">Per week</th><th scope="col">Two weeks</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">June</th><td data-prix>€1,700</td><td>—</td></tr>
+      <tr><th scope="row">August</th><td data-prix>€2,100</td><td data-prix>€4,100</td></tr>
+      <tr><th scope="row">October</th><td data-prix>€1,000</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p class="gt-compris" data-anime>Included: household linen, cleaning, wi-fi, parking. 2027 rates on request.</p>
+</section>
+<section class="calendrier fond-pierre" id="calendrier" aria-labelledby="cal-titre">
+  <div class="cal-tete">
+    <h2 id="cal-titre" data-anime="lignes">The 2026 calendar</h2>
+    <p data-anime>The weeks published for 2026, now past.</p>
+  </div>
+  <ul class="cal-semaines" data-effet="semaines-grisees">
+    <li class="cal-semaine cal-semaine--reserve" data-fin="2026-06-20" style="--i:0">
+      <p class="cal-dates">13 – 20 June</p>
+      <p class="cal-etat"><span class="cal-etat-avant">Booked</span><span class="cal-etat-passee">Past</span></p>
+    </li><li class="cal-semaine cal-semaine--reserve" data-fin="2026-08-15" style="--i:1">
+      <p class="cal-dates">8 – 15 August</p>
+      <p class="cal-etat"><span class="cal-etat-avant">Booked</span><span class="cal-etat-passee">Past</span></p>
+    </li><li class="cal-semaine cal-semaine--reserve" data-fin="2026-08-22" style="--i:2">
+      <p class="cal-dates">15 – 22 August</p>
+      <p class="cal-etat"><span class="cal-etat-avant">Booked</span><span class="cal-etat-passee">Past</span></p>
+    </li><li class="cal-semaine cal-semaine--libre" data-fin="2026-10-24" style="--i:3">
+      <p class="cal-dates">17 – 24 October</p>
+      <p class="cal-etat"><span class="cal-etat-avant">Available</span><span class="cal-etat-passee">Past</span></p>
+    </li><li class="cal-semaine cal-semaine--libre" data-fin="2026-10-31" style="--i:4">
+      <p class="cal-dates">24 – 31 October</p>
+      <p class="cal-etat"><span class="cal-etat-avant">Available</span><span class="cal-etat-passee">Past</span></p>
+    </li>
+  </ul>
+  <p class="cal-2027" data-anime><strong>2027 season:</strong> the calendar is not published yet. Ask for your dates and Isabelle will reply.</p>
+</section>
+<section class="conditions" id="conditions" aria-labelledby="cond-titre">
+  <h2 id="cond-titre" data-anime="lignes">Terms</h2>
+  <dl class="cond-liste" data-anime="cascade">
+    <div><dt>Length of stay</dt><dd>7 nights minimum</dd></div><div><dt>Check-in and check-out</dt><dd>Check-in from 11 am, check-out before 11 am</dd></div><div><dt>Guests</dt><dd>6 at most</dd></div><div><dt>Deposit</dt><dd>30% on booking, balance before arrival</dd></div><div><dt>Security deposit</dt><dd>€500</dd></div><div><dt>Cleaning</dt><dd>Included</dd></div><div><dt>Smoking</dt><dd>Non-smoking house</dd></div><div><dt>Pets</dt><dd>Not allowed</dd></div><div><dt>Parties</dt><dd>Not allowed</dd></div>
+  </dl>
+</section>
+<section class="demande fond-bassin" id="demande" aria-labelledby="dem-titre">
+  <div class="dem-tete">
+    <h2 id="dem-titre" data-anime="lignes">Ask for my dates</h2>
+    <p data-anime>Three steps, one minute: Isabelle will reply with availability and the rate.</p>
+    <ol class="dem-etapes" aria-label="Request steps">
+      <li class="actif" data-pastille="1">Your dates</li><li data-pastille="2">Your party</li><li data-pastille="3">Your details</li>
+    </ol>
+  </div>
+  <div class="dem-corps">
+    <form class="dem-form formulaire" data-formulaire data-demande action="#" novalidate data-textes="{&quot;erreurDates&quot;:&quot;Enter an arrival and a departure date.&quot;,&quot;erreurNuits&quot;:&quot;Choose at least 7 nights.&quot;,&quot;aideDates&quot;:&quot;Seven nights at least.&quot;,&quot;aidePersonnes&quot;:&quot;Six people at most, children included.&quot;,&quot;erreurPersonnes&quot;:&quot;Six people at most.&quot;,&quot;tarifVide&quot;:&quot;Depends on the month&quot;}" data-tarifs="{&quot;6&quot;:&quot;€1,700 / per week&quot;,&quot;8&quot;:&quot;€2,100 / per week&quot;,&quot;10&quot;:&quot;€1,000 / per week&quot;}">
+      <fieldset class="dem-pas" data-pas="1">
+        <legend>Your dates</legend>
+        <div class="dem-ligne">
+          <div class="champ"><label for="d-arrivee">Arrival</label><input id="d-arrivee" name="arrivee" type="date" required></div>
+          <div class="champ"><label for="d-depart">Departure</label><input id="d-depart" name="depart" type="date" required></div>
+        </div>
+        <p class="dem-aide" data-aide-dates>Seven nights at least.</p>
+        <button type="button" class="bouton" data-suivant>Continue</button>
+      </fieldset>
+      <fieldset class="dem-pas" data-pas="2" hidden>
+        <legend>Your party</legend>
+        <div class="dem-ligne">
+          <div class="champ"><label for="d-adultes">Adults</label><input id="d-adultes" name="adultes" type="number" min="1" max="6" value="2" required></div>
+          <div class="champ"><label for="d-enfants">Children</label><input id="d-enfants" name="enfants" type="number" min="0" max="5" value="0"></div>
+        </div>
+        <p class="dem-aide" data-aide-personnes>Six people at most, children included.</p>
+        <div class="dem-nav"><button type="button" class="bouton bouton--contour-clair" data-precedent>Back</button><button type="button" class="bouton" data-suivant>Continue</button></div>
+      </fieldset>
+      <fieldset class="dem-pas" data-pas="3" hidden>
+        <legend>Your details</legend>
+        <div class="dem-ligne">
+          <div class="champ"><label for="d-prenom">First name</label><input id="d-prenom" name="prenom" autocomplete="given-name" required></div>
+          <div class="champ"><label for="d-nom">Last name</label><input id="d-nom" name="nom" autocomplete="family-name" required></div>
+        </div>
+        <div class="dem-ligne">
+          <div class="champ"><label for="d-email">Email</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="d-tel">Phone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="champ"><label for="d-message">Message</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+        <p class="mention-donnees">Your details are only used to answer your request. Privacy policy: to be completed.</p>
+        <div class="dem-nav"><button type="button" class="bouton bouton--contour-clair" data-precedent>Back</button><button type="submit" class="bouton">Send the request</button></div>
+      </fieldset>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+    <aside class="dem-recap" aria-live="polite">
+      <p class="dem-recap-titre">Your request</p>
+      <dl>
+        <div><dt>Dates</dt><dd data-r-dates>—</dd></div>
+        <div><dt>Nights</dt><dd data-r-nuits>—</dd></div>
+        <div><dt>Guests</dt><dd data-r-personnes>2</dd></div>
+        <div><dt>2026 guide</dt><dd data-r-tarif>Depends on the month</dd></div>
+      </dl>
+      <p class="dem-recap-note">Mock-up: nothing is sent.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-complet-clair.svg" alt="Provence Villa Aix" width="72" height="89">
+      <p>Holiday house with a pool for six, between Sainte-Victoire and Sainte-Baume.</p>
+    </div>
+    <nav aria-label="Contents">
+      <p><strong>Contents</strong></p>
+      <ul><li><a href="/en" data-libelle="Home">Home</a></li><li><a href="/en/la-maison" data-libelle="The house">The house</a></li><li><a href="/en/la-region" data-libelle="The area">The area</a></li><li><a href="/en/tarifs-reservation" data-libelle="Rates and booking" aria-current="page">Rates and booking</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Rousset, Provence (13)</strong></p>
+      <ul>
+        <li><a href="tel:+33683834239">06 83 83 42 39</a></li>
+        <li><a href="https://wa.me/33683834239" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+        <li><a href="mailto:contact@provencevillaaix.fr">contact@provencevillaaix.fr</a></li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice · Privacy policy: to be completed</p><p>Mock-up: forms are simulated, nothing is sent.</p><p>© 2026 Provence Villa Aix</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683834239">Call</a>
+  <a class="bouton" href="/en/tarifs-reservation#demande" data-libelle="Rates and booking">Book</a>
+</div>
+</body>
+</html>

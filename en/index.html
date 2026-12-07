@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Provence Villa Aix: house with a pool in Rousset, near Aix-en-Provence</title>
+<meta name="claude:search" content="Maquette du site d'une maison de vacances avec piscine en Provence, pour six personnes. On y découvre la maison, la région, les tarifs à la semaine et une demande de dates en trois étapes. Couleurs blanc chaux, pierre et bleu bassin, grandes photos et petites animations.">
+<meta name="description" content="A 140 m² holiday house for 6 in Rousset: 3 bedrooms, fenced 7 × 4 m pool, terrace under a pergola. Aix is 15 minutes away.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://provence-villa-aix-maquette.vercel.app/en">
+<link rel="alternate" hreflang="fr" href="https://provence-villa-aix-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://provence-villa-aix-maquette.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://provence-villa-aix-maquette.vercel.app/">
+<style>:root{--fond:#FAF7F1;--texte:#1F2A2E;--voile-fond:#0F4C5C;--menu-fond:#0F4C5C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FAF7F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Provence Villa Aix">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Provence Villa Aix: house with a pool in Rousset, near Aix-en-Provence">
+<meta property="og:description" content="A 140 m² holiday house for 6 in Rousset: 3 bedrooms, fenced 7 × 4 m pool, terrace under a pergola. Aix is 15 minutes away.">
+<meta property="og:url" content="https://provence-villa-aix-maquette.vercel.app/en">
+<meta property="og:image" content="https://provence-villa-aix-maquette.vercel.app/assets/partage/accueil-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The terrace under the pergola at Provence Villa Aix, looking out over the pines">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":"Real description from the survey, to be completed."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="92" height="79"><span data-voile-libelle>Home</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="230" height="196" data-ouverture-objet>
+  <p class="ouverture-nom">Provence Villa Aix</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Rousset · Provence</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Provence Villa Aix" data-libelle="Home" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="46" height="39"><span>Provence Villa Aix</span>
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/la-maison" data-libelle="The house">The house</a></li><li><a href="/en/la-region" data-libelle="The area">The area</a></li><li><a href="/en/tarifs-reservation" data-libelle="Rates and booking">Rates and booking</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/tarifs-reservation#demande" data-libelle="Rates and booking">Book</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home" aria-current="page">Home</a></li><li style="--i:1"><a href="/en/la-maison" class="menu-lien" data-libelle="The house">The house</a></li><li style="--i:2"><a href="/en/la-region" class="menu-lien" data-libelle="The area">The area</a></li><li style="--i:3"><a href="/en/tarifs-reservation" class="menu-lien" data-libelle="Rates and booking">Rates and booking</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33683834239">Call 06 83 83 42 39</a></p>
+  <p><a class="lien-fleche" href="https://wa.me/33683834239" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+  <p><a class="entete-langue" href="/" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-sur bloc-ouverture">Rousset, near Aix-en-Provence</p>
+    <h1 class="hero-titre bloc-ouverture"><span class="hero-ligne">A house,</span> <span class="hero-ligne"><em>a pool,</em></span> <span class="hero-ligne">Provence all around</span></h1>
+    <p class="hero-intro masque-ecran-bas bloc-ouverture">140 m² for six, between Sainte-Victoire and Sainte-Baume. Isabelle rents it by the week.</p>
+    <div class="hero-actions bloc-ouverture">
+      <a href="/en/tarifs-reservation#demande" class="bouton" data-libelle="Rates and booking" data-action-principale data-survol="magnetique">Ask for my dates</a>
+      <a href="/en/la-maison" class="lien-fleche" data-libelle="The house">See the house</a>
+    </div>
+    <p class="hero-info bloc-ouverture" data-info-cle>Sleeps 6 · 3 bedrooms · 7 × 4 m pool</p>
+  </div>
+  <div class="hero-cadre" data-iris-centre>
+    <figure class="media hero-media" style="--cadrage:62% 50%;--cadrage-mobile:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/terrasse-mobile-640.webp 640w, /assets/images/terrasse-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 58vw">
+    <img src="/assets/images/terrasse-1280.webp" srcset="/assets/images/terrasse-640.webp 640w, /assets/images/terrasse-1280.webp 1280w, /assets/images/terrasse-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 58vw" alt="The terrace under the pergola, armchairs and table, looking out over the pines and the mountain" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <span class="pergola" data-effet="ombre-pergola" data-boucle-css aria-hidden="true"></span>
+  </div>
+</section>
+<section class="maison" id="maison" aria-labelledby="maison-titre">
+  <div class="maison-tete">
+    <p class="surtitre" data-anime>Morning · the house</p>
+    <h2 id="maison-titre" data-anime="lignes">Three bedrooms, sleeps six</h2>
+    <p data-anime>A large living room with an open kitchen, a TV room, a bathroom, a shower room and two toilets. Air conditioning, wi-fi, linen and cleaning included.</p>
+    <p data-anime><a href="/en/la-maison" class="lien-fleche" data-libelle="The house">See the house</a></p>
+  </div>
+  <div class="lits" data-effet="lits-a-l-echelle">
+    <p class="lits-legende">The beds, to scale</p>
+    <ul class="lits-liste">
+      <li class="lit" style="--l:160;--i:0">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">160 × 200</span>
+  <span class="lit-nom">Double bedroom</span>
+</li>
+      <li class="lit" style="--l:160;--i:1">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">160 × 200</span>
+  <span class="lit-nom">Connecting bedroom</span>
+</li>
+      <li class="lit" style="--l:140;--i:2">
+  <span class="lit-plan" aria-hidden="true"><span class="lit-oreillers"></span></span>
+  <span class="lit-cote" aria-hidden="true">140 × 200</span>
+  <span class="lit-nom">Connecting bedroom</span>
+</li>
+    </ul>
+    <p class="lits-pied">Two connecting bedrooms: handy for families.</p>
+  </div>
+  <div class="maison-photos-cadre" tabindex="0" role="region" aria-label="Photos of the house"><ul class="maison-photos" data-anime="cascade">
+    <li><figure class="media " style="--cadrage:45% 55%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/sejour-960.webp" srcset="/assets/images/sejour-480.webp 480w, /assets/images/sejour-640.webp 640w, /assets/images/sejour-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="The living room: sofa, armchairs and coffee table" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media " style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/salle-a-manger-960.webp" srcset="/assets/images/salle-a-manger-480.webp 480w, /assets/images/salle-a-manger-640.webp 640w, /assets/images/salle-a-manger-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="The large table and the open kitchen, with the stove" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media " style="--cadrage:40% 60%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chambre-rose-960.webp" srcset="/assets/images/chambre-rose-480.webp 480w, /assets/images/chambre-rose-640.webp 640w, /assets/images/chambre-rose-960.webp 960w" sizes="(max-width: 760px) 80vw, 30vw" alt="One of the bedrooms, double bed against a pink wall" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul></div>
+</section>
+<section class="bassin" id="piscine" data-moment data-scene aria-labelledby="bassin-titre">
+  <div class="bassin-collant" data-collant>
+    <div class="bassin-eau" data-effet="piscine">
+      <canvas class="bassin-canvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="bassin-plan" aria-hidden="true">
+      <span class="bassin-margelle"></span>
+      <svg class="bassin-cloture" viewBox="0 0 100 100"><rect class="cloture-trait" x="2" y="2" width="96" height="96" rx="6" pathLength="1"/><rect class="cloture-piquets" x="2" y="2" width="96" height="96" rx="6"/></svg>
+      <span class="cote cote--longueur"><span class="cote-trait"></span><span class="cote-valeur">7 m</span></span>
+      <span class="cote cote--largeur"><span class="cote-trait"></span><span class="cote-valeur">4 m</span></span>
+      <span class="jauge"><span class="jauge-eau"></span><span class="jauge-valeur">1.15 m</span></span>
+    </div>
+    <div class="bassin-cartes">
+      <div class="bassin-carte" data-etape="0">
+        <p class="surtitre">Noon · the pool</p>
+        <h2 id="bassin-titre">Touch the water.</h2>
+        <p>It is yours all week long.</p>
+        <p class="bassin-indice"><span class="indice-souris">Move your mouse over the water</span><span class="indice-doigt">Touch the water</span></p>
+      </div>
+      <div class="bassin-carte" data-etape="1">
+        <p class="surtitre">The pool</p>
+        <p class="bassin-chiffre">7 × 4 m, 1.15 m deep</p>
+        <p>Seven metres long, four wide, one metre fifteen deep.</p>
+      </div>
+      <div class="bassin-carte" data-etape="2">
+        <p class="surtitre">Around it</p>
+        <p class="bassin-chiffre">Fenced all around</p>
+        <p>And for shade, the 25 m² terrace under its pergola.</p>
+      </div>
+      <div class="bassin-carte bassin-carte--fin" data-etape="3">
+        <figure class="media bassin-photo" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/piscine-960.webp" srcset="/assets/images/piscine-480.webp 480w, /assets/images/piscine-640.webp 640w, /assets/images/piscine-960.webp 960w" sizes="(max-width: 760px) 40vw, 24vw" alt="The real pool, behind its wooden fence, in the garden" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div>
+          <p class="bassin-chiffre">The real one, in the garden.</p>
+          <p class="bassin-fin-actions"><a href="/en/tarifs-reservation" class="bouton" data-libelle="Rates and booking">See the weeks</a></p>
+        </div>
+      </div>
+    </div>
+    <p class="bassin-mention">Drawing to the pool&#39;s dimensions</p>
+  </div>
+</section>
+<section class="escapades" id="escapades" aria-labelledby="escapades-titre">
+  <div class="escapades-tete">
+    <p class="surtitre" data-anime>Afternoon · day trips</p>
+    <h2 id="escapades-titre" data-anime="lignes">Aix, the sea, the hills</h2>
+    <p data-anime>Driving times from the house, as given by Isabelle.</p>
+  </div>
+  <ol class="escapades-liste" data-effet="minutes-qui-comptent">
+    <li class="escapade" style="--i:0">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/aix-1168.webp" srcset="/assets/images/grok/aix-480.webp 480w, /assets/images/grok/aix-640.webp 640w, /assets/images/grok/aix-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="A square shaded by plane trees, with its small fountain" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-min" data-min="15">15</span><span class="escapade-unite"> min</span></p>
+      <h3>Aix-en-Provence</h3>
+      <p>Its squares, markets and fountains.</p>
+    </li><li class="escapade" style="--i:1">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/port-1168.webp" srcset="/assets/images/grok/port-480.webp 480w, /assets/images/grok/port-640.webp 640w, /assets/images/grok/port-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="Fishing boats in a small harbour" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-min" data-min="40">40</span><span class="escapade-unite"> min</span></p>
+      <h3>Marseille</h3>
+      <p>The Old Port and the city by the water.</p>
+    </li><li class="escapade" style="--i:2">
+      <figure class="media escapade-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/grok/crique-1168.webp" srcset="/assets/images/grok/crique-480.webp 480w, /assets/images/grok/crique-640.webp 640w, /assets/images/grok/crique-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="A white limestone cove with turquoise water, seen through the pines" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+      <p class="escapade-temps"><span class="escapade-avant">40 to</span> <span class="escapade-min" data-min="45">45</span><span class="escapade-unite"> min</span></p>
+      <h3>The calanques and the sea</h3>
+      <p>Cassis, La Ciotat, Saint-Cyr-sur-Mer, Carry-le-Rouet.</p>
+    </li><li class="escapade" style="--i:3">
+      <figure class="media escapade-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/lavande-1168.webp" srcset="/assets/images/lavande-480.webp 480w, /assets/images/lavande-640.webp 640w, /assets/images/lavande-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 24vw" alt="A field of lavender in bloom" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <p class="escapade-temps"><span class="escapade-journee">For the day</span></p>
+      <h3>The Luberon and the Verdon</h3>
+      <p>Luberon villages, Lake Sainte-Croix, the gorges.</p>
+    </li>
+  </ol>
+  <p class="escapades-acces" data-anime>Aix TGV station 30 min · Marseille airport 45 min · <a href="/en/la-region" class="lien-fleche" data-libelle="The area">The area</a></p>
+</section>
+<section class="avis fond-bassin" id="avis" aria-labelledby="avis-titre">
+  <div class="avis-tete">
+    <p class="surtitre avis-sur" data-anime><span class="soleil-couchant" data-effet="soleil-couchant" aria-hidden="true"><span class="soleil-disque"></span><span class="soleil-horizon"></span></span>Evening · the guests</p>
+    <h2 id="avis-titre" data-anime="lignes">What they say</h2>
+    <p class="avis-note" data-anime><span class="avis-points" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> 5/5 on HomeExchange, where Isabelle has been hosting for nearly nine years.</p>
+  </div>
+  <ul class="avis-liste" data-anime="cascade">
+    <li><blockquote><p>Very pleasant house, perfectly located to explore the region.</p></blockquote></li>
+    <li><blockquote><p>Excellent family stay in a peaceful and comfortable home.</p></blockquote></li>
+    <li><blockquote><p>Wonderful welcome and beautiful Provençal surroundings.</p></blockquote></li>
+  </ul>
+  <figure class="media avis-media" data-grok data-fx="parallaxe" style="--cadrage:68% 50%;aspect-ratio:4 / 5">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/soir-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/soir-1280.webp" srcset="/assets/images/grok/soir-640.webp 640w, /assets/images/grok/soir-1280.webp 1280w, /assets/images/grok/soir-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 40vw" alt="A glass of rosé on a stone wall at sunset" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+</section>
+<section class="semaines" id="semaines" aria-labelledby="semaines-titre">
+  <div class="semaines-tete">
+    <p class="surtitre" data-anime>The weeks</p>
+    <h2 id="semaines-titre" data-anime="lignes">One week, at least</h2>
+    <p data-anime>2026 rates, for reference: linen, cleaning, wi-fi and parking included.</p>
+  </div>
+  <ul class="tickets" data-effet="tickets-semaines">
+    <li class="ticket" style="--i:0">
+      <p class="ticket-mois">June</p>
+      <p class="ticket-prix" data-prix>€1,700</p>
+      <p class="ticket-unite">per week</p>
+    </li><li class="ticket" style="--i:1">
+      <p class="ticket-mois">August</p>
+      <p class="ticket-prix" data-prix>€2,100</p>
+      <p class="ticket-unite">per week</p>
+      <p class="ticket-plus">€4,100 for two weeks</p>
+    </li><li class="ticket" style="--i:2">
+      <p class="ticket-mois">October</p>
+      <p class="ticket-prix" data-prix>€1,000</p>
+      <p class="ticket-unite">per week</p>
+    </li>
+  </ul>
+  <p class="semaines-pied" data-anime><strong>2027 season: ask for your dates.</strong> Seven nights minimum, check-in from 11 am, check-out before 11 am. <a href="/en/tarifs-reservation" class="lien-fleche" data-libelle="Rates and booking">Rates and terms</a></p>
+</section>
+<section class="fin fond-bassin" id="fin" aria-labelledby="fin-titre">
+  <img class="fin-logo" src="/assets/images/logo-complet-clair.svg" alt="" width="212" height="262" data-effet="logo-qui-se-dessine">
+  <div class="fin-texte">
+    <h2 id="fin-titre" data-anime="lignes">Your 2027 dates, <em>at the house</em></h2>
+    <p data-anime>Tell Isabelle when you are coming and how many you will be: she will reply with availability and the rate.</p>
+    <p class="fin-actions" data-anime><a href="/en/tarifs-reservation#demande" class="bouton bouton--clair" data-libelle="Rates and booking">Ask for my dates</a>
+      <a class="bouton bouton--contour-clair" href="https://wa.me/33683834239" target="_blank" rel="noopener">Message on WhatsApp</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-complet-clair.svg" alt="Provence Villa Aix" width="72" height="89">
+      <p>Holiday house with a pool for six, between Sainte-Victoire and Sainte-Baume.</p>
+    </div>
+    <nav aria-label="Contents">
+      <p><strong>Contents</strong></p>
+      <ul><li><a href="/en" data-libelle="Home" aria-current="page">Home</a></li><li><a href="/en/la-maison" data-libelle="The house">The house</a></li><li><a href="/en/la-region" data-libelle="The area">The area</a></li><li><a href="/en/tarifs-reservation" data-libelle="Rates and booking">Rates and booking</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Rousset, Provence (13)</strong></p>
+      <ul>
+        <li><a href="tel:+33683834239">06 83 83 42 39</a></li>
+        <li><a href="https://wa.me/33683834239" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+        <li><a href="mailto:contact@provencevillaaix.fr">contact@provencevillaaix.fr</a></li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice · Privacy policy: to be completed</p><p>Mock-up: forms are simulated, nothing is sent.</p><p>© 2026 Provence Villa Aix</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33683834239">Call</a>
+  <a class="bouton" href="/en/tarifs-reservation#demande" data-libelle="Rates and booking">Book</a>
+</div>
+</body>
+</html>

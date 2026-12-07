@@ -1,0 +1,1820 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/logo.png",
+    "role": "logo",
+    "alt": "Provence Villa Aix",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "76facb8848bd8d61",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 7274
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Provence Villa Aix\", sizes: '240px' })"
+  },
+  "terrasse": {
+    "nom": "terrasse",
+    "source": "recu/site/idealement-situee-coeur-charmant.jpg",
+    "role": "ouverture",
+    "alt": "La terrasse sous la pergola, fauteuils et table, vue sur les pins et la montagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5d478811ff5cbc0a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 83,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "terrasse-640.webp",
+      "terrasse-1280.webp",
+      "terrasse-1920.webp",
+      "terrasse-mobile-640.webp",
+      "terrasse-mobile-1080.webp"
+    ],
+    "poids": {
+      "terrasse-640.webp": 60838,
+      "terrasse-1280.webp": 239064,
+      "terrasse-1920.webp": 342786,
+      "terrasse-mobile-640.webp": 182974,
+      "terrasse-mobile-1080.webp": 301422
+    },
+    "media": "c.media({ nom: 'terrasse', alt: \"La terrasse sous la pergola, fauteuils et table, vue sur les pins et la montagne\", cadrage: '51% 50%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "piscine": {
+    "nom": "piscine",
+    "source": "recu/site/maison-vacances-piscine-privee-4.jpg",
+    "role": "galerie",
+    "alt": "La piscine derrière sa clôture en bois, au milieu du jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "399957040ca74a74",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 8.3,
+      "l": 96.9,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piscine-480.webp",
+      "piscine-640.webp",
+      "piscine-960.webp"
+    ],
+    "poids": {
+      "piscine-480.webp": 66500,
+      "piscine-640.webp": 119326,
+      "piscine-960.webp": 261802
+    },
+    "media": "c.media({ nom: 'piscine', alt: \"La piscine derrière sa clôture en bois, au milieu du jardin\", cadrage: '47% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "jardin-piscine": {
+    "nom": "jardin-piscine",
+    "source": "recu/site/maison-vacances-piscine-privee-3.jpg",
+    "role": "galerie",
+    "alt": "Le jardin vert et la piscine clôturée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "330ebe25b428f4d1",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jardin-piscine-480.webp",
+      "jardin-piscine-640.webp",
+      "jardin-piscine-960.webp"
+    ],
+    "poids": {
+      "jardin-piscine-480.webp": 59178,
+      "jardin-piscine-640.webp": 105692,
+      "jardin-piscine-960.webp": 232578
+    },
+    "media": "c.media({ nom: 'jardin-piscine', alt: \"Le jardin vert et la piscine clôturée\", cadrage: '51% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "jardin-escalier": {
+    "nom": "jardin-escalier",
+    "source": "recu/site/maison-vacances-piscine-privee-2.jpg",
+    "role": "galerie",
+    "alt": "L'escalier de pierre du jardin, près de la piscine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a02314d03b29a96c",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jardin-escalier-480.webp",
+      "jardin-escalier-640.webp",
+      "jardin-escalier-960.webp"
+    ],
+    "poids": {
+      "jardin-escalier-480.webp": 64074,
+      "jardin-escalier-640.webp": 115086,
+      "jardin-escalier-960.webp": 247978
+    },
+    "media": "c.media({ nom: 'jardin-escalier', alt: \"L'escalier de pierre du jardin, près de la piscine\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "jardin": {
+    "nom": "jardin",
+    "source": "recu/site/maison-vacances-piscine-privee.jpg",
+    "role": "galerie",
+    "alt": "Le jardin, ses arbres et la piscine en contrebas",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "128ceffc39fbaba9",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jardin-480.webp",
+      "jardin-640.webp",
+      "jardin-960.webp"
+    ],
+    "poids": {
+      "jardin-480.webp": 54476,
+      "jardin-640.webp": 99360,
+      "jardin-960.webp": 225902
+    },
+    "media": "c.media({ nom: 'jardin', alt: \"Le jardin, ses arbres et la piscine en contrebas\", cadrage: '52% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "sejour": {
+    "nom": "sejour",
+    "source": "recu/site/maison-vacances-piscine-rousset-5.jpg",
+    "role": "galerie",
+    "alt": "Le séjour : canapé, fauteuils et table basse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f257e3c558bef3a2",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 48%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.2,
+      "l": 96.9,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sejour-480.webp",
+      "sejour-640.webp",
+      "sejour-960.webp"
+    ],
+    "poids": {
+      "sejour-480.webp": 21648,
+      "sejour-640.webp": 34858,
+      "sejour-960.webp": 67470
+    },
+    "media": "c.media({ nom: 'sejour', alt: \"Le séjour : canapé, fauteuils et table basse\", cadrage: '51% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "salle-a-manger": {
+    "nom": "salle-a-manger",
+    "source": "recu/site/maison-vacances-piscine-rousset-6.jpg",
+    "role": "galerie",
+    "alt": "La grande table et la cuisine ouverte, avec le poêle",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4be5a8b297709924",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-a-manger-480.webp",
+      "salle-a-manger-640.webp",
+      "salle-a-manger-960.webp"
+    ],
+    "poids": {
+      "salle-a-manger-480.webp": 24840,
+      "salle-a-manger-640.webp": 38884,
+      "salle-a-manger-960.webp": 74440
+    },
+    "media": "c.media({ nom: 'salle-a-manger', alt: \"La grande table et la cuisine ouverte, avec le poêle\", cadrage: '49% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "piece-de-vie": {
+    "nom": "piece-de-vie",
+    "source": "recu/site/maison-vacances-piscine-rousset-7.jpg",
+    "role": "galerie",
+    "alt": "La pièce de vie vue depuis l'escalier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e58bdc1eaff7fae3",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.2,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piece-de-vie-480.webp",
+      "piece-de-vie-640.webp",
+      "piece-de-vie-960.webp"
+    ],
+    "poids": {
+      "piece-de-vie-480.webp": 24908,
+      "piece-de-vie-640.webp": 40362,
+      "piece-de-vie-960.webp": 78524
+    },
+    "media": "c.media({ nom: 'piece-de-vie', alt: \"La pièce de vie vue depuis l'escalier\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-blanche": {
+    "nom": "chambre-blanche",
+    "source": "recu/site/maison-vacances-piscine-rousset-2.jpg",
+    "role": "galerie",
+    "alt": "Une chambre claire, lit double et placard",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6576e0da96714290",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "53% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-blanche-480.webp",
+      "chambre-blanche-640.webp",
+      "chambre-blanche-960.webp"
+    ],
+    "poids": {
+      "chambre-blanche-480.webp": 22158,
+      "chambre-blanche-640.webp": 35572,
+      "chambre-blanche-960.webp": 67460
+    },
+    "media": "c.media({ nom: 'chambre-blanche', alt: \"Une chambre claire, lit double et placard\", cadrage: '53% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-rose": {
+    "nom": "chambre-rose",
+    "source": "recu/site/maison-vacances-piscine-rousset-8.jpg",
+    "role": "galerie",
+    "alt": "Une chambre au mur rose, lit double",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e000533edfbe7c6b",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 8.3,
+      "l": 100,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-rose-480.webp",
+      "chambre-rose-640.webp",
+      "chambre-rose-960.webp"
+    ],
+    "poids": {
+      "chambre-rose-480.webp": 20742,
+      "chambre-rose-640.webp": 34490,
+      "chambre-rose-960.webp": 69738
+    },
+    "media": "c.media({ nom: 'chambre-rose', alt: \"Une chambre au mur rose, lit double\", cadrage: '52% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "chambre-fenetre": {
+    "nom": "chambre-fenetre",
+    "source": "recu/site/maison-vacances-piscine-rousset-9.jpg",
+    "role": "galerie",
+    "alt": "Une pièce lumineuse avec banquette-lit sous la fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "62f6667ac468a910",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "34% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 4.2,
+      "l": 96.9,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1440,
+      "source": [
+        1920,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chambre-fenetre-480.webp",
+      "chambre-fenetre-640.webp",
+      "chambre-fenetre-960.webp"
+    ],
+    "poids": {
+      "chambre-fenetre-480.webp": 22192,
+      "chambre-fenetre-640.webp": 36932,
+      "chambre-fenetre-960.webp": 74254
+    },
+    "media": "c.media({ nom: 'chambre-fenetre', alt: \"Une pièce lumineuse avec banquette-lit sous la fenêtre\", cadrage: '34% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "salle-de-bain": {
+    "nom": "salle-de-bain",
+    "source": "recu/site/maison-vacances-piscine-rousset-3.jpg",
+    "role": "galerie",
+    "alt": "La salle de bain en mosaïque",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19ef0f004fa672d0",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 46%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-de-bain-480.webp",
+      "salle-de-bain-640.webp",
+      "salle-de-bain-960.webp"
+    ],
+    "poids": {
+      "salle-de-bain-480.webp": 32238,
+      "salle-de-bain-640.webp": 53806,
+      "salle-de-bain-960.webp": 105612
+    },
+    "media": "c.media({ nom: 'salle-de-bain', alt: \"La salle de bain en mosaïque\", cadrage: '51% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "cuisine": {
+    "nom": "cuisine",
+    "source": "recu/site/maison-vacances-piscine-rousset-15.jpg",
+    "role": "vignette",
+    "alt": "La cuisine équipée",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "41f6e25d8ea4eb34",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "43% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 600,
+      "height": 450,
+      "source": [
+        600,
+        450
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "600 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 600 px après recadrage)"
+    ],
+    "fichiers": [
+      "cuisine-480.webp",
+      "cuisine-640.webp"
+    ],
+    "poids": {
+      "cuisine-480.webp": 25274,
+      "cuisine-640.webp": 36582
+    },
+    "media": "c.media({ nom: 'cuisine', alt: \"La cuisine équipée\", cadrage: '43% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "facade": {
+    "nom": "facade",
+    "source": "recu/site/maison-vacances-piscine-rousset-16.jpg",
+    "role": "vignette",
+    "alt": "La façade blanche aux volets bruns, entre les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "9eb7669d7531e873",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 40%",
+    "sujet": {
+      "x": 12.5,
+      "y": 9.4,
+      "l": 75,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 450,
+      "height": 600,
+      "source": [
+        450,
+        600
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "450 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 450 px après recadrage)"
+    ],
+    "fichiers": [
+      "facade-480.webp",
+      "facade-640.webp"
+    ],
+    "poids": {
+      "facade-480.webp": 61472,
+      "facade-640.webp": 86340
+    },
+    "media": "c.media({ nom: 'facade', alt: \"La façade blanche aux volets bruns, entre les arbres\", cadrage: '49% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "baie": {
+    "nom": "baie",
+    "source": "recu/site/maison-vacances-piscine-rousset-4.jpg",
+    "role": "ouverture",
+    "alt": "Une baie de la côte, eau turquoise et bateaux au mouillage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "af9987bb2c33b460",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "51% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 37,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1441
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "baie-640.webp",
+      "baie-1280.webp",
+      "baie-1920.webp",
+      "baie-mobile-640.webp",
+      "baie-mobile-1080.webp"
+    ],
+    "poids": {
+      "baie-640.webp": 40330,
+      "baie-1280.webp": 102064,
+      "baie-1920.webp": 165626,
+      "baie-mobile-640.webp": 68192,
+      "baie-mobile-1080.webp": 122468
+    },
+    "media": "c.media({ nom: 'baie', alt: \"Une baie de la côte, eau turquoise et bateaux au mouillage\", cadrage: '51% 66%', cadrageMobile: '50% 52%', sizes: '100vw', priorite: true })"
+  },
+  "lavande": {
+    "nom": "lavande",
+    "source": "recu/site/maison-vacances-piscine-rousset.jpg",
+    "role": "carte-service",
+    "alt": "Un champ de lavande en fleur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "61ca19a821006e5d",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 61%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lavande-480.webp",
+      "lavande-640.webp",
+      "lavande-1168.webp"
+    ],
+    "poids": {
+      "lavande-480.webp": 20142,
+      "lavande-640.webp": 31642,
+      "lavande-1168.webp": 75202
+    },
+    "media": "c.media({ nom: 'lavande', alt: \"Un champ de lavande en fleur\", cadrage: '45% 61%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/soir": {
+    "nom": "grok/soir",
+    "source": "recu/grok/g-soir.jpg",
+    "role": "section-fond",
+    "alt": "Un verre de rosé sur un muret de pierre au soleil couchant",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1fcc5796917952e9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 34%"
+    },
+    "cadrage": "52% 34%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/soir-640.webp",
+      "grok/soir-1280.webp",
+      "grok/soir-1920.webp",
+      "grok/soir-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/soir-640.webp": 34816,
+      "grok/soir-1280.webp": 97582,
+      "grok/soir-1920.webp": 155670,
+      "grok/soir-mobile-640.webp": 71760
+    },
+    "media": "c.media({ nom: 'grok/soir', alt: \"Un verre de rosé sur un muret de pierre au soleil couchant\", cadrage: '52% 34%', cadrageMobile: '50% 34%', sizes: '100vw' })"
+  },
+  "grok/aix": {
+    "nom": "grok/aix",
+    "source": "recu/grok/g-aix.jpg",
+    "role": "carte-service",
+    "alt": "Une place ombragée de platanes et sa petite fontaine",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "021fd85803a0c2d8",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "32% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 90.6,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/aix-480.webp",
+      "grok/aix-640.webp",
+      "grok/aix-1168.webp"
+    ],
+    "poids": {
+      "grok/aix-480.webp": 48928,
+      "grok/aix-640.webp": 85874,
+      "grok/aix-1168.webp": 252522
+    },
+    "media": "c.media({ nom: 'grok/aix', alt: \"Une place ombragée de platanes et sa petite fontaine\", cadrage: '32% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/port": {
+    "nom": "grok/port",
+    "source": "recu/grok/g-port.jpg",
+    "role": "carte-service",
+    "alt": "Barques de pêche dans un petit port",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "81041d8162869e8b",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/port-480.webp",
+      "grok/port-640.webp",
+      "grok/port-1168.webp"
+    ],
+    "poids": {
+      "grok/port-480.webp": 33578,
+      "grok/port-640.webp": 54258,
+      "grok/port-1168.webp": 134550
+    },
+    "media": "c.media({ nom: 'grok/port', alt: \"Barques de pêche dans un petit port\", cadrage: '46% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/crique": {
+    "nom": "grok/crique",
+    "source": "recu/grok/g-crique.jpg",
+    "role": "carte-service",
+    "alt": "Une crique de calcaire blanc et d'eau turquoise vue depuis les pins",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "66672eea82945f89",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "55% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/crique-480.webp",
+      "grok/crique-640.webp",
+      "grok/crique-1168.webp"
+    ],
+    "poids": {
+      "grok/crique-480.webp": 52672,
+      "grok/crique-640.webp": 93550,
+      "grok/crique-1168.webp": 274290
+    },
+    "media": "c.media({ nom: 'grok/crique', alt: \"Une crique de calcaire blanc et d'eau turquoise vue depuis les pins\", cadrage: '55% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/tarifs": {
+    "nom": "grok/tarifs",
+    "source": "recu/grok/g-tarifs.jpg",
+    "role": "ouverture",
+    "alt": "Serviette, chapeau de paille et livre au bord d'une piscine",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d2735f1b87f10d49",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 57%"
+    },
+    "cadrage": "65% 45%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/tarifs-640.webp",
+      "grok/tarifs-1280.webp",
+      "grok/tarifs-1920.webp",
+      "grok/tarifs-mobile-640.webp",
+      "grok/tarifs-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/tarifs-640.webp": 39396,
+      "grok/tarifs-1280.webp": 154726,
+      "grok/tarifs-1920.webp": 264576,
+      "grok/tarifs-mobile-640.webp": 117850,
+      "grok/tarifs-mobile-1080.webp": 237062
+    },
+    "media": "c.media({ nom: 'grok/tarifs', alt: \"Serviette, chapeau de paille et livre au bord d'une piscine\", cadrage: '65% 45%', cadrageMobile: '51% 57%', sizes: '100vw', priorite: true })"
+  },
+  "grok/contact": {
+    "nom": "grok/contact",
+    "source": "recu/grok/g-contact.jpg",
+    "role": "ouverture",
+    "alt": "Une vieille clé et son étiquette sur une table de jardin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3570932b180a816b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 51%"
+    },
+    "cadrage": "53% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-640.webp",
+      "grok/contact-1280.webp",
+      "grok/contact-1920.webp",
+      "grok/contact-mobile-640.webp",
+      "grok/contact-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-640.webp": 49378,
+      "grok/contact-1280.webp": 150134,
+      "grok/contact-1920.webp": 242644,
+      "grok/contact-mobile-640.webp": 106454,
+      "grok/contact-mobile-1080.webp": 198346
+    },
+    "media": "c.media({ nom: 'grok/contact', alt: \"Une vieille clé et son étiquette sur une table de jardin\", cadrage: '53% 43%', cadrageMobile: '55% 51%', sizes: '100vw', priorite: true })"
+  },
+  "grok/linge": {
+    "nom": "grok/linge",
+    "source": "recu/grok/g-linge.jpg",
+    "role": "section-fond",
+    "alt": "Du linge de lin clair dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "39ca35de21cdeebd",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "70% 54%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 75,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/linge-640.webp",
+      "grok/linge-1280.webp",
+      "grok/linge-1920.webp",
+      "grok/linge-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/linge-640.webp": 35904,
+      "grok/linge-1280.webp": 101278,
+      "grok/linge-1920.webp": 162410,
+      "grok/linge-mobile-640.webp": 84428
+    },
+    "media": "c.media({ nom: 'grok/linge', alt: \"Du linge de lin clair dans la lumière du matin\", cadrage: '70% 54%', cadrageMobile: '50% 54%', sizes: '100vw' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/g-404.jpg",
+    "role": "404",
+    "alt": "Une bouée seule sur l'eau turquoise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "74c1eb42abffd70c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 63%"
+    },
+    "cadrage": "23% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 20302,
+      "grok/page-404-1280.webp": 69344,
+      "grok/page-404-1600.webp": 95204,
+      "grok/page-404-mobile-640.webp": 56638
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une bouée seule sur l'eau turquoise\", cadrage: '23% 63%', cadrageMobile: '50% 63%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}
